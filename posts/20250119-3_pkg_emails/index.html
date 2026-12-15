@@ -233,7 +233,7 @@ window.Quarto = {
   <li><a href="#evaluation-du-nombre-maximal-de-mails-présents-dans-la-colonne-authorsr" id="toc-evaluation-du-nombre-maximal-de-mails-présents-dans-la-colonne-authorsr" class="nav-link" data-scroll-target="#evaluation-du-nombre-maximal-de-mails-présents-dans-la-colonne-authorsr"><span class="header-section-number">3</span> Evaluation du nombre maximal de mails présents dans la colonne <code>Authors@R</code></a></li>
   <li><a href="#extraction-des-emails" id="toc-extraction-des-emails" class="nav-link" data-scroll-target="#extraction-des-emails"><span class="header-section-number">4</span> Extraction des emails</a></li>
   <li><a href="#récupération-du-nombre-de-lignes-pour-chacune-des-matrices" id="toc-récupération-du-nombre-de-lignes-pour-chacune-des-matrices" class="nav-link" data-scroll-target="#récupération-du-nombre-de-lignes-pour-chacune-des-matrices"><span class="header-section-number">5</span> Récupération du nombre de lignes pour chacune des matrices</a></li>
-  <li><a href="#transformation-des-26068-matrices-en-une-seule-matrice" id="toc-transformation-des-26068-matrices-en-une-seule-matrice" class="nav-link" data-scroll-target="#transformation-des-26068-matrices-en-une-seule-matrice"><span class="header-section-number">6</span> Transformation des 26068 matrices en une seule matrice</a></li>
+  <li><a href="#transformation-des-26086-matrices-en-une-seule-matrice" id="toc-transformation-des-26086-matrices-en-une-seule-matrice" class="nav-link" data-scroll-target="#transformation-des-26086-matrices-en-une-seule-matrice"><span class="header-section-number">6</span> Transformation des 26086 matrices en une seule matrice</a></li>
   <li><a href="#ajout-des-champs-package-version-et-depends-mutation-en-tibble" id="toc-ajout-des-champs-package-version-et-depends-mutation-en-tibble" class="nav-link" data-scroll-target="#ajout-des-champs-package-version-et-depends-mutation-en-tibble"><span class="header-section-number">7</span> Ajout des champs <code>Package</code>, <code>Version</code> et <code>Depends</code> + mutation en <code>tibble</code></a></li>
   <li><a href="#création-dun-tibble-sans-les-emails-doublons" id="toc-création-dun-tibble-sans-les-emails-doublons" class="nav-link" data-scroll-target="#création-dun-tibble-sans-les-emails-doublons"><span class="header-section-number">8</span> Création d’un tibble sans les emails doublons</a></li>
   <li><a href="#comparatif-du-nombre-demails-trouvés-par-rapport-au-nombre-estimé" id="toc-comparatif-du-nombre-demails-trouvés-par-rapport-au-nombre-estimé" class="nav-link" data-scroll-target="#comparatif-du-nombre-demails-trouvés-par-rapport-au-nombre-estimé"><span class="header-section-number">9</span> Comparatif du nombre d’emails trouvés par rapport au nombre estimé</a>
@@ -358,23 +358,23 @@ Note
 <span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>pkg_version_non_unique</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="ugxnjpbxgp" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#ugxnjpbxgp table {
+<div id="uwpigdjcdd" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#uwpigdjcdd table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#ugxnjpbxgp thead, #ugxnjpbxgp tbody, #ugxnjpbxgp tfoot, #ugxnjpbxgp tr, #ugxnjpbxgp td, #ugxnjpbxgp th {
+#uwpigdjcdd thead, #uwpigdjcdd tbody, #uwpigdjcdd tfoot, #uwpigdjcdd tr, #uwpigdjcdd td, #uwpigdjcdd th {
   border-style: none;
 }
 
-#ugxnjpbxgp p {
+#uwpigdjcdd p {
   margin: 0;
   padding: 0;
 }
 
-#ugxnjpbxgp .gt_table {
+#uwpigdjcdd .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -400,12 +400,12 @@ Note
   border-left-color: #D3D3D3;
 }
 
-#ugxnjpbxgp .gt_caption {
+#uwpigdjcdd .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#ugxnjpbxgp .gt_title {
+#uwpigdjcdd .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -417,7 +417,7 @@ Note
   border-bottom-width: 0;
 }
 
-#ugxnjpbxgp .gt_subtitle {
+#uwpigdjcdd .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -429,7 +429,7 @@ Note
   border-top-width: 0;
 }
 
-#ugxnjpbxgp .gt_heading {
+#uwpigdjcdd .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -441,13 +441,13 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#ugxnjpbxgp .gt_bottom_border {
+#uwpigdjcdd .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#ugxnjpbxgp .gt_col_headings {
+#uwpigdjcdd .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -462,7 +462,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#ugxnjpbxgp .gt_col_heading {
+#uwpigdjcdd .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -482,7 +482,7 @@ Note
   overflow-x: hidden;
 }
 
-#ugxnjpbxgp .gt_column_spanner_outer {
+#uwpigdjcdd .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -494,15 +494,15 @@ Note
   padding-right: 4px;
 }
 
-#ugxnjpbxgp .gt_column_spanner_outer:first-child {
+#uwpigdjcdd .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#ugxnjpbxgp .gt_column_spanner_outer:last-child {
+#uwpigdjcdd .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#ugxnjpbxgp .gt_column_spanner {
+#uwpigdjcdd .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -514,11 +514,11 @@ Note
   width: 100%;
 }
 
-#ugxnjpbxgp .gt_spanner_row {
+#uwpigdjcdd .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#ugxnjpbxgp .gt_group_heading {
+#uwpigdjcdd .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -544,7 +544,7 @@ Note
   text-align: left;
 }
 
-#ugxnjpbxgp .gt_empty_group_heading {
+#uwpigdjcdd .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -559,15 +559,15 @@ Note
   vertical-align: middle;
 }
 
-#ugxnjpbxgp .gt_from_md > :first-child {
+#uwpigdjcdd .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#ugxnjpbxgp .gt_from_md > :last-child {
+#uwpigdjcdd .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#ugxnjpbxgp .gt_row {
+#uwpigdjcdd .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -586,7 +586,7 @@ Note
   overflow-x: hidden;
 }
 
-#ugxnjpbxgp .gt_stub {
+#uwpigdjcdd .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -599,7 +599,7 @@ Note
   padding-right: 5px;
 }
 
-#ugxnjpbxgp .gt_stub_row_group {
+#uwpigdjcdd .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -613,15 +613,15 @@ Note
   vertical-align: top;
 }
 
-#ugxnjpbxgp .gt_row_group_first td {
+#uwpigdjcdd .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#ugxnjpbxgp .gt_row_group_first th {
+#uwpigdjcdd .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#ugxnjpbxgp .gt_summary_row {
+#uwpigdjcdd .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -631,16 +631,16 @@ Note
   padding-right: 5px;
 }
 
-#ugxnjpbxgp .gt_first_summary_row {
+#uwpigdjcdd .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#ugxnjpbxgp .gt_first_summary_row.thick {
+#uwpigdjcdd .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#ugxnjpbxgp .gt_last_summary_row {
+#uwpigdjcdd .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -650,7 +650,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#ugxnjpbxgp .gt_grand_summary_row {
+#uwpigdjcdd .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -660,7 +660,7 @@ Note
   padding-right: 5px;
 }
 
-#ugxnjpbxgp .gt_first_grand_summary_row {
+#uwpigdjcdd .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -670,7 +670,7 @@ Note
   border-top-color: #D3D3D3;
 }
 
-#ugxnjpbxgp .gt_last_grand_summary_row_top {
+#uwpigdjcdd .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -680,11 +680,11 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#ugxnjpbxgp .gt_striped {
+#uwpigdjcdd .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#ugxnjpbxgp .gt_table_body {
+#uwpigdjcdd .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -693,7 +693,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#ugxnjpbxgp .gt_footnotes {
+#uwpigdjcdd .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -707,7 +707,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#ugxnjpbxgp .gt_footnote {
+#uwpigdjcdd .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -716,7 +716,7 @@ Note
   padding-right: 5px;
 }
 
-#ugxnjpbxgp .gt_sourcenotes {
+#uwpigdjcdd .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -730,7 +730,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#ugxnjpbxgp .gt_sourcenote {
+#uwpigdjcdd .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -738,72 +738,72 @@ Note
   padding-right: 5px;
 }
 
-#ugxnjpbxgp .gt_left {
+#uwpigdjcdd .gt_left {
   text-align: left;
 }
 
-#ugxnjpbxgp .gt_center {
+#uwpigdjcdd .gt_center {
   text-align: center;
 }
 
-#ugxnjpbxgp .gt_right {
+#uwpigdjcdd .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#ugxnjpbxgp .gt_font_normal {
+#uwpigdjcdd .gt_font_normal {
   font-weight: normal;
 }
 
-#ugxnjpbxgp .gt_font_bold {
+#uwpigdjcdd .gt_font_bold {
   font-weight: bold;
 }
 
-#ugxnjpbxgp .gt_font_italic {
+#uwpigdjcdd .gt_font_italic {
   font-style: italic;
 }
 
-#ugxnjpbxgp .gt_super {
+#uwpigdjcdd .gt_super {
   font-size: 65%;
 }
 
-#ugxnjpbxgp .gt_footnote_marks {
+#uwpigdjcdd .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#ugxnjpbxgp .gt_asterisk {
+#uwpigdjcdd .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#ugxnjpbxgp .gt_indent_1 {
+#uwpigdjcdd .gt_indent_1 {
   text-indent: 5px;
 }
 
-#ugxnjpbxgp .gt_indent_2 {
+#uwpigdjcdd .gt_indent_2 {
   text-indent: 10px;
 }
 
-#ugxnjpbxgp .gt_indent_3 {
+#uwpigdjcdd .gt_indent_3 {
   text-indent: 15px;
 }
 
-#ugxnjpbxgp .gt_indent_4 {
+#uwpigdjcdd .gt_indent_4 {
   text-indent: 20px;
 }
 
-#ugxnjpbxgp .gt_indent_5 {
+#uwpigdjcdd .gt_indent_5 {
   text-indent: 25px;
 }
 
-#ugxnjpbxgp .katex-display {
+#uwpigdjcdd .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#ugxnjpbxgp div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#uwpigdjcdd div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -913,18 +913,6 @@ Note
 <td class="gt_row gt_right" headers="Version">7.3-66</td>
 <td class="gt_row gt_left" headers="Depends">R (&gt;= 4.7), grDevices, graphics, stats, utils</td>
 <td class="gt_row gt_left" headers="Date/Publication">2026-07-15 10:58:26 UTC</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_left" headers="Package">Matrix</td>
-<td class="gt_row gt_right" headers="Version">1.7-7</td>
-<td class="gt_row gt_left" headers="Depends">R (&gt;= 4.4), methods</td>
-<td class="gt_row gt_left" headers="Date/Publication">2026-12-07 16:30:02 UTC</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="Package">Matrix</td>
-<td class="gt_row gt_right" headers="Version">1.7-7</td>
-<td class="gt_row gt_left" headers="Depends">R (&gt;= 4.7), methods</td>
-<td class="gt_row gt_left" headers="Date/Publication">2026-12-07 16:30:02 UTC</td>
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="Package">mgcv</td>
@@ -1051,7 +1039,7 @@ Important
 <span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>emails_total_estimated <span class="ot">&lt;-</span> emails_count_per_pkg <span class="sc">|&gt;</span> <span class="fu">sum</span>()</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
-<p>Le nombre d’adresses de messagerie possiblement exploitables correspond au nombre de symboles <code>@</code> présents dans l’ensemble des données de la colonne <code>Authors@R</code>, soit ici : <strong>43314</strong></p>
+<p>Le nombre d’adresses de messagerie possiblement exploitables correspond au nombre de symboles <code>@</code> présents dans l’ensemble des données de la colonne <code>Authors@R</code>, soit ici : <strong>43353</strong></p>
 </section>
 <section id="extraction-des-emails" class="level2" data-number="4">
 <h2 data-number="4" class="anchored" data-anchor-id="extraction-des-emails"><span class="header-section-number">4</span> Extraction des emails</h2>
@@ -1109,8 +1097,8 @@ Important
 <span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;  [76]  1  1  4  1  1  1  1  3  1  2  1  1  1  4  1  1  2  3  3  1  1  1  1  3  1</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="transformation-des-26068-matrices-en-une-seule-matrice" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="transformation-des-26068-matrices-en-une-seule-matrice"><span class="header-section-number">6</span> Transformation des 26068 matrices en une seule matrice</h2>
+<section id="transformation-des-26086-matrices-en-une-seule-matrice" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="transformation-des-26086-matrices-en-une-seule-matrice"><span class="header-section-number">6</span> Transformation des 26086 matrices en une seule matrice</h2>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>single_matrix <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, emails_in_authorsR)</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
@@ -1136,23 +1124,23 @@ Important
 <span id="cb10-15"><a href="#cb10-15" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb10-16"><a href="#cb10-16" aria-hidden="true" tabindex="-1"></a>tbl_all_emails_in_authorsR[<span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>, <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">4</span>, <span class="dv">5</span>)] <span class="sc">|&gt;</span> <span class="fu">gt</span>()</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="esbtwuytgz" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#esbtwuytgz table {
+<div id="nbsgclctcc" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#nbsgclctcc table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#esbtwuytgz thead, #esbtwuytgz tbody, #esbtwuytgz tfoot, #esbtwuytgz tr, #esbtwuytgz td, #esbtwuytgz th {
+#nbsgclctcc thead, #nbsgclctcc tbody, #nbsgclctcc tfoot, #nbsgclctcc tr, #nbsgclctcc td, #nbsgclctcc th {
   border-style: none;
 }
 
-#esbtwuytgz p {
+#nbsgclctcc p {
   margin: 0;
   padding: 0;
 }
 
-#esbtwuytgz .gt_table {
+#nbsgclctcc .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1178,12 +1166,12 @@ Important
   border-left-color: #D3D3D3;
 }
 
-#esbtwuytgz .gt_caption {
+#nbsgclctcc .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#esbtwuytgz .gt_title {
+#nbsgclctcc .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1195,7 +1183,7 @@ Important
   border-bottom-width: 0;
 }
 
-#esbtwuytgz .gt_subtitle {
+#nbsgclctcc .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1207,7 +1195,7 @@ Important
   border-top-width: 0;
 }
 
-#esbtwuytgz .gt_heading {
+#nbsgclctcc .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1219,13 +1207,13 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#esbtwuytgz .gt_bottom_border {
+#nbsgclctcc .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#esbtwuytgz .gt_col_headings {
+#nbsgclctcc .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1240,7 +1228,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#esbtwuytgz .gt_col_heading {
+#nbsgclctcc .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1260,7 +1248,7 @@ Important
   overflow-x: hidden;
 }
 
-#esbtwuytgz .gt_column_spanner_outer {
+#nbsgclctcc .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1272,15 +1260,15 @@ Important
   padding-right: 4px;
 }
 
-#esbtwuytgz .gt_column_spanner_outer:first-child {
+#nbsgclctcc .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#esbtwuytgz .gt_column_spanner_outer:last-child {
+#nbsgclctcc .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#esbtwuytgz .gt_column_spanner {
+#nbsgclctcc .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1292,11 +1280,11 @@ Important
   width: 100%;
 }
 
-#esbtwuytgz .gt_spanner_row {
+#nbsgclctcc .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#esbtwuytgz .gt_group_heading {
+#nbsgclctcc .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1322,7 +1310,7 @@ Important
   text-align: left;
 }
 
-#esbtwuytgz .gt_empty_group_heading {
+#nbsgclctcc .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1337,15 +1325,15 @@ Important
   vertical-align: middle;
 }
 
-#esbtwuytgz .gt_from_md > :first-child {
+#nbsgclctcc .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#esbtwuytgz .gt_from_md > :last-child {
+#nbsgclctcc .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#esbtwuytgz .gt_row {
+#nbsgclctcc .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1364,7 +1352,7 @@ Important
   overflow-x: hidden;
 }
 
-#esbtwuytgz .gt_stub {
+#nbsgclctcc .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1377,7 +1365,7 @@ Important
   padding-right: 5px;
 }
 
-#esbtwuytgz .gt_stub_row_group {
+#nbsgclctcc .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1391,15 +1379,15 @@ Important
   vertical-align: top;
 }
 
-#esbtwuytgz .gt_row_group_first td {
+#nbsgclctcc .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#esbtwuytgz .gt_row_group_first th {
+#nbsgclctcc .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#esbtwuytgz .gt_summary_row {
+#nbsgclctcc .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1409,16 +1397,16 @@ Important
   padding-right: 5px;
 }
 
-#esbtwuytgz .gt_first_summary_row {
+#nbsgclctcc .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#esbtwuytgz .gt_first_summary_row.thick {
+#nbsgclctcc .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#esbtwuytgz .gt_last_summary_row {
+#nbsgclctcc .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1428,7 +1416,7 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#esbtwuytgz .gt_grand_summary_row {
+#nbsgclctcc .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1438,7 +1426,7 @@ Important
   padding-right: 5px;
 }
 
-#esbtwuytgz .gt_first_grand_summary_row {
+#nbsgclctcc .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1448,7 +1436,7 @@ Important
   border-top-color: #D3D3D3;
 }
 
-#esbtwuytgz .gt_last_grand_summary_row_top {
+#nbsgclctcc .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1458,11 +1446,11 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#esbtwuytgz .gt_striped {
+#nbsgclctcc .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#esbtwuytgz .gt_table_body {
+#nbsgclctcc .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1471,7 +1459,7 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#esbtwuytgz .gt_footnotes {
+#nbsgclctcc .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1485,7 +1473,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#esbtwuytgz .gt_footnote {
+#nbsgclctcc .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1494,7 +1482,7 @@ Important
   padding-right: 5px;
 }
 
-#esbtwuytgz .gt_sourcenotes {
+#nbsgclctcc .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1508,7 +1496,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#esbtwuytgz .gt_sourcenote {
+#nbsgclctcc .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1516,72 +1504,72 @@ Important
   padding-right: 5px;
 }
 
-#esbtwuytgz .gt_left {
+#nbsgclctcc .gt_left {
   text-align: left;
 }
 
-#esbtwuytgz .gt_center {
+#nbsgclctcc .gt_center {
   text-align: center;
 }
 
-#esbtwuytgz .gt_right {
+#nbsgclctcc .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#esbtwuytgz .gt_font_normal {
+#nbsgclctcc .gt_font_normal {
   font-weight: normal;
 }
 
-#esbtwuytgz .gt_font_bold {
+#nbsgclctcc .gt_font_bold {
   font-weight: bold;
 }
 
-#esbtwuytgz .gt_font_italic {
+#nbsgclctcc .gt_font_italic {
   font-style: italic;
 }
 
-#esbtwuytgz .gt_super {
+#nbsgclctcc .gt_super {
   font-size: 65%;
 }
 
-#esbtwuytgz .gt_footnote_marks {
+#nbsgclctcc .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#esbtwuytgz .gt_asterisk {
+#nbsgclctcc .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#esbtwuytgz .gt_indent_1 {
+#nbsgclctcc .gt_indent_1 {
   text-indent: 5px;
 }
 
-#esbtwuytgz .gt_indent_2 {
+#nbsgclctcc .gt_indent_2 {
   text-indent: 10px;
 }
 
-#esbtwuytgz .gt_indent_3 {
+#nbsgclctcc .gt_indent_3 {
   text-indent: 15px;
 }
 
-#esbtwuytgz .gt_indent_4 {
+#nbsgclctcc .gt_indent_4 {
   text-indent: 20px;
 }
 
-#esbtwuytgz .gt_indent_5 {
+#nbsgclctcc .gt_indent_5 {
   text-indent: 25px;
 }
 
-#esbtwuytgz .katex-display {
+#nbsgclctcc .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#esbtwuytgz div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#nbsgclctcc div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1700,23 +1688,23 @@ Important
 <span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>summary_emails_per_pkg[<span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>, ] <span class="sc">|&gt;</span> <span class="fu">gt</span>() </span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="bkqzvveevz" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#bkqzvveevz table {
+<div id="umwwseyyba" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#umwwseyyba table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#bkqzvveevz thead, #bkqzvveevz tbody, #bkqzvveevz tfoot, #bkqzvveevz tr, #bkqzvveevz td, #bkqzvveevz th {
+#umwwseyyba thead, #umwwseyyba tbody, #umwwseyyba tfoot, #umwwseyyba tr, #umwwseyyba td, #umwwseyyba th {
   border-style: none;
 }
 
-#bkqzvveevz p {
+#umwwseyyba p {
   margin: 0;
   padding: 0;
 }
 
-#bkqzvveevz .gt_table {
+#umwwseyyba .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1742,12 +1730,12 @@ Important
   border-left-color: #D3D3D3;
 }
 
-#bkqzvveevz .gt_caption {
+#umwwseyyba .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#bkqzvveevz .gt_title {
+#umwwseyyba .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1759,7 +1747,7 @@ Important
   border-bottom-width: 0;
 }
 
-#bkqzvveevz .gt_subtitle {
+#umwwseyyba .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1771,7 +1759,7 @@ Important
   border-top-width: 0;
 }
 
-#bkqzvveevz .gt_heading {
+#umwwseyyba .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1783,13 +1771,13 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#bkqzvveevz .gt_bottom_border {
+#umwwseyyba .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#bkqzvveevz .gt_col_headings {
+#umwwseyyba .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1804,7 +1792,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#bkqzvveevz .gt_col_heading {
+#umwwseyyba .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1824,7 +1812,7 @@ Important
   overflow-x: hidden;
 }
 
-#bkqzvveevz .gt_column_spanner_outer {
+#umwwseyyba .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1836,15 +1824,15 @@ Important
   padding-right: 4px;
 }
 
-#bkqzvveevz .gt_column_spanner_outer:first-child {
+#umwwseyyba .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#bkqzvveevz .gt_column_spanner_outer:last-child {
+#umwwseyyba .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#bkqzvveevz .gt_column_spanner {
+#umwwseyyba .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1856,11 +1844,11 @@ Important
   width: 100%;
 }
 
-#bkqzvveevz .gt_spanner_row {
+#umwwseyyba .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#bkqzvveevz .gt_group_heading {
+#umwwseyyba .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1886,7 +1874,7 @@ Important
   text-align: left;
 }
 
-#bkqzvveevz .gt_empty_group_heading {
+#umwwseyyba .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1901,15 +1889,15 @@ Important
   vertical-align: middle;
 }
 
-#bkqzvveevz .gt_from_md > :first-child {
+#umwwseyyba .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#bkqzvveevz .gt_from_md > :last-child {
+#umwwseyyba .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#bkqzvveevz .gt_row {
+#umwwseyyba .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1928,7 +1916,7 @@ Important
   overflow-x: hidden;
 }
 
-#bkqzvveevz .gt_stub {
+#umwwseyyba .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1941,7 +1929,7 @@ Important
   padding-right: 5px;
 }
 
-#bkqzvveevz .gt_stub_row_group {
+#umwwseyyba .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1955,15 +1943,15 @@ Important
   vertical-align: top;
 }
 
-#bkqzvveevz .gt_row_group_first td {
+#umwwseyyba .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#bkqzvveevz .gt_row_group_first th {
+#umwwseyyba .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#bkqzvveevz .gt_summary_row {
+#umwwseyyba .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1973,16 +1961,16 @@ Important
   padding-right: 5px;
 }
 
-#bkqzvveevz .gt_first_summary_row {
+#umwwseyyba .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#bkqzvveevz .gt_first_summary_row.thick {
+#umwwseyyba .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#bkqzvveevz .gt_last_summary_row {
+#umwwseyyba .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1992,7 +1980,7 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#bkqzvveevz .gt_grand_summary_row {
+#umwwseyyba .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2002,7 +1990,7 @@ Important
   padding-right: 5px;
 }
 
-#bkqzvveevz .gt_first_grand_summary_row {
+#umwwseyyba .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2012,7 +2000,7 @@ Important
   border-top-color: #D3D3D3;
 }
 
-#bkqzvveevz .gt_last_grand_summary_row_top {
+#umwwseyyba .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2022,11 +2010,11 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#bkqzvveevz .gt_striped {
+#umwwseyyba .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#bkqzvveevz .gt_table_body {
+#umwwseyyba .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2035,7 +2023,7 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#bkqzvveevz .gt_footnotes {
+#umwwseyyba .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2049,7 +2037,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#bkqzvveevz .gt_footnote {
+#umwwseyyba .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -2058,7 +2046,7 @@ Important
   padding-right: 5px;
 }
 
-#bkqzvveevz .gt_sourcenotes {
+#umwwseyyba .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2072,7 +2060,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#bkqzvveevz .gt_sourcenote {
+#umwwseyyba .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -2080,72 +2068,72 @@ Important
   padding-right: 5px;
 }
 
-#bkqzvveevz .gt_left {
+#umwwseyyba .gt_left {
   text-align: left;
 }
 
-#bkqzvveevz .gt_center {
+#umwwseyyba .gt_center {
   text-align: center;
 }
 
-#bkqzvveevz .gt_right {
+#umwwseyyba .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#bkqzvveevz .gt_font_normal {
+#umwwseyyba .gt_font_normal {
   font-weight: normal;
 }
 
-#bkqzvveevz .gt_font_bold {
+#umwwseyyba .gt_font_bold {
   font-weight: bold;
 }
 
-#bkqzvveevz .gt_font_italic {
+#umwwseyyba .gt_font_italic {
   font-style: italic;
 }
 
-#bkqzvveevz .gt_super {
+#umwwseyyba .gt_super {
   font-size: 65%;
 }
 
-#bkqzvveevz .gt_footnote_marks {
+#umwwseyyba .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#bkqzvveevz .gt_asterisk {
+#umwwseyyba .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#bkqzvveevz .gt_indent_1 {
+#umwwseyyba .gt_indent_1 {
   text-indent: 5px;
 }
 
-#bkqzvveevz .gt_indent_2 {
+#umwwseyyba .gt_indent_2 {
   text-indent: 10px;
 }
 
-#bkqzvveevz .gt_indent_3 {
+#umwwseyyba .gt_indent_3 {
   text-indent: 15px;
 }
 
-#bkqzvveevz .gt_indent_4 {
+#umwwseyyba .gt_indent_4 {
   text-indent: 20px;
 }
 
-#bkqzvveevz .gt_indent_5 {
+#umwwseyyba .gt_indent_5 {
   text-indent: 25px;
 }
 
-#bkqzvveevz .katex-display {
+#umwwseyyba .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#bkqzvveevz div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#umwwseyyba div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -2255,7 +2243,7 @@ Important
 <span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">pull</span>()</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
-<p>Le nombre total d’adresse de messagerie trouvées (doublons compris) vaut <strong>43260</strong> à comparer avec les <strong>43314</strong> symboles <code>@</code> découverts dans l’ensemble des champs <code>Authors@R</code></p>
+<p>Le nombre total d’adresse de messagerie trouvées (doublons compris) vaut <strong>43299</strong> à comparer avec les <strong>43353</strong> symboles <code>@</code> découverts dans l’ensemble des champs <code>Authors@R</code></p>
 <section id="récupération-des-lignes-où-le-nombre-demails-nest-pas-celui-espéré" class="level3" data-number="9.1">
 <h3 data-number="9.1" class="anchored" data-anchor-id="récupération-des-lignes-où-le-nombre-demails-nest-pas-celui-espéré"><span class="header-section-number">9.1</span> Récupération des lignes où le nombre d’emails n’est pas celui espéré</h3>
 <p>On compare la valeur du champ <code>emails_count</code> à celle du champ <code>emails_count_estimated</code> (Parce que les adresses doublons sont considérées comme adresses valides)</p>
@@ -2273,23 +2261,23 @@ Important
 <span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">gt</span>()</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="whxokkiyxn" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#whxokkiyxn table {
+<div id="ormsddyevc" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#ormsddyevc table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#whxokkiyxn thead, #whxokkiyxn tbody, #whxokkiyxn tfoot, #whxokkiyxn tr, #whxokkiyxn td, #whxokkiyxn th {
+#ormsddyevc thead, #ormsddyevc tbody, #ormsddyevc tfoot, #ormsddyevc tr, #ormsddyevc td, #ormsddyevc th {
   border-style: none;
 }
 
-#whxokkiyxn p {
+#ormsddyevc p {
   margin: 0;
   padding: 0;
 }
 
-#whxokkiyxn .gt_table {
+#ormsddyevc .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -2315,12 +2303,12 @@ Important
   border-left-color: #D3D3D3;
 }
 
-#whxokkiyxn .gt_caption {
+#ormsddyevc .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#whxokkiyxn .gt_title {
+#ormsddyevc .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -2332,7 +2320,7 @@ Important
   border-bottom-width: 0;
 }
 
-#whxokkiyxn .gt_subtitle {
+#ormsddyevc .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -2344,7 +2332,7 @@ Important
   border-top-width: 0;
 }
 
-#whxokkiyxn .gt_heading {
+#ormsddyevc .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -2356,13 +2344,13 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#whxokkiyxn .gt_bottom_border {
+#ormsddyevc .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#whxokkiyxn .gt_col_headings {
+#ormsddyevc .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2377,7 +2365,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#whxokkiyxn .gt_col_heading {
+#ormsddyevc .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2397,7 +2385,7 @@ Important
   overflow-x: hidden;
 }
 
-#whxokkiyxn .gt_column_spanner_outer {
+#ormsddyevc .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2409,15 +2397,15 @@ Important
   padding-right: 4px;
 }
 
-#whxokkiyxn .gt_column_spanner_outer:first-child {
+#ormsddyevc .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#whxokkiyxn .gt_column_spanner_outer:last-child {
+#ormsddyevc .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#whxokkiyxn .gt_column_spanner {
+#ormsddyevc .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -2429,11 +2417,11 @@ Important
   width: 100%;
 }
 
-#whxokkiyxn .gt_spanner_row {
+#ormsddyevc .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#whxokkiyxn .gt_group_heading {
+#ormsddyevc .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2459,7 +2447,7 @@ Important
   text-align: left;
 }
 
-#whxokkiyxn .gt_empty_group_heading {
+#ormsddyevc .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -2474,15 +2462,15 @@ Important
   vertical-align: middle;
 }
 
-#whxokkiyxn .gt_from_md > :first-child {
+#ormsddyevc .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#whxokkiyxn .gt_from_md > :last-child {
+#ormsddyevc .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#whxokkiyxn .gt_row {
+#ormsddyevc .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2501,7 +2489,7 @@ Important
   overflow-x: hidden;
 }
 
-#whxokkiyxn .gt_stub {
+#ormsddyevc .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2514,7 +2502,7 @@ Important
   padding-right: 5px;
 }
 
-#whxokkiyxn .gt_stub_row_group {
+#ormsddyevc .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2528,15 +2516,15 @@ Important
   vertical-align: top;
 }
 
-#whxokkiyxn .gt_row_group_first td {
+#ormsddyevc .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#whxokkiyxn .gt_row_group_first th {
+#ormsddyevc .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#whxokkiyxn .gt_summary_row {
+#ormsddyevc .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2546,16 +2534,16 @@ Important
   padding-right: 5px;
 }
 
-#whxokkiyxn .gt_first_summary_row {
+#ormsddyevc .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#whxokkiyxn .gt_first_summary_row.thick {
+#ormsddyevc .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#whxokkiyxn .gt_last_summary_row {
+#ormsddyevc .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2565,7 +2553,7 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#whxokkiyxn .gt_grand_summary_row {
+#ormsddyevc .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2575,7 +2563,7 @@ Important
   padding-right: 5px;
 }
 
-#whxokkiyxn .gt_first_grand_summary_row {
+#ormsddyevc .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2585,7 +2573,7 @@ Important
   border-top-color: #D3D3D3;
 }
 
-#whxokkiyxn .gt_last_grand_summary_row_top {
+#ormsddyevc .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2595,11 +2583,11 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#whxokkiyxn .gt_striped {
+#ormsddyevc .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#whxokkiyxn .gt_table_body {
+#ormsddyevc .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2608,7 +2596,7 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#whxokkiyxn .gt_footnotes {
+#ormsddyevc .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2622,7 +2610,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#whxokkiyxn .gt_footnote {
+#ormsddyevc .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -2631,7 +2619,7 @@ Important
   padding-right: 5px;
 }
 
-#whxokkiyxn .gt_sourcenotes {
+#ormsddyevc .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2645,7 +2633,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#whxokkiyxn .gt_sourcenote {
+#ormsddyevc .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -2653,72 +2641,72 @@ Important
   padding-right: 5px;
 }
 
-#whxokkiyxn .gt_left {
+#ormsddyevc .gt_left {
   text-align: left;
 }
 
-#whxokkiyxn .gt_center {
+#ormsddyevc .gt_center {
   text-align: center;
 }
 
-#whxokkiyxn .gt_right {
+#ormsddyevc .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#whxokkiyxn .gt_font_normal {
+#ormsddyevc .gt_font_normal {
   font-weight: normal;
 }
 
-#whxokkiyxn .gt_font_bold {
+#ormsddyevc .gt_font_bold {
   font-weight: bold;
 }
 
-#whxokkiyxn .gt_font_italic {
+#ormsddyevc .gt_font_italic {
   font-style: italic;
 }
 
-#whxokkiyxn .gt_super {
+#ormsddyevc .gt_super {
   font-size: 65%;
 }
 
-#whxokkiyxn .gt_footnote_marks {
+#ormsddyevc .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#whxokkiyxn .gt_asterisk {
+#ormsddyevc .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#whxokkiyxn .gt_indent_1 {
+#ormsddyevc .gt_indent_1 {
   text-indent: 5px;
 }
 
-#whxokkiyxn .gt_indent_2 {
+#ormsddyevc .gt_indent_2 {
   text-indent: 10px;
 }
 
-#whxokkiyxn .gt_indent_3 {
+#ormsddyevc .gt_indent_3 {
   text-indent: 15px;
 }
 
-#whxokkiyxn .gt_indent_4 {
+#ormsddyevc .gt_indent_4 {
   text-indent: 20px;
 }
 
-#whxokkiyxn .gt_indent_5 {
+#ormsddyevc .gt_indent_5 {
   text-indent: 25px;
 }
 
-#whxokkiyxn .katex-display {
+#ormsddyevc .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#whxokkiyxn div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#ormsddyevc div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -2945,23 +2933,23 @@ Important
 <span id="cb15-27"><a href="#cb15-27" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="dqfwfyxbzd" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#dqfwfyxbzd table {
+<div id="kqtvhauxti" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#kqtvhauxti table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#dqfwfyxbzd thead, #dqfwfyxbzd tbody, #dqfwfyxbzd tfoot, #dqfwfyxbzd tr, #dqfwfyxbzd td, #dqfwfyxbzd th {
+#kqtvhauxti thead, #kqtvhauxti tbody, #kqtvhauxti tfoot, #kqtvhauxti tr, #kqtvhauxti td, #kqtvhauxti th {
   border-style: none;
 }
 
-#dqfwfyxbzd p {
+#kqtvhauxti p {
   margin: 0;
   padding: 0;
 }
 
-#dqfwfyxbzd .gt_table {
+#kqtvhauxti .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -2987,12 +2975,12 @@ Important
   border-left-color: #D3D3D3;
 }
 
-#dqfwfyxbzd .gt_caption {
+#kqtvhauxti .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#dqfwfyxbzd .gt_title {
+#kqtvhauxti .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -3004,7 +2992,7 @@ Important
   border-bottom-width: 0;
 }
 
-#dqfwfyxbzd .gt_subtitle {
+#kqtvhauxti .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -3016,7 +3004,7 @@ Important
   border-top-width: 0;
 }
 
-#dqfwfyxbzd .gt_heading {
+#kqtvhauxti .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -3028,13 +3016,13 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#dqfwfyxbzd .gt_bottom_border {
+#kqtvhauxti .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#dqfwfyxbzd .gt_col_headings {
+#kqtvhauxti .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3049,7 +3037,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#dqfwfyxbzd .gt_col_heading {
+#kqtvhauxti .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3069,7 +3057,7 @@ Important
   overflow-x: hidden;
 }
 
-#dqfwfyxbzd .gt_column_spanner_outer {
+#kqtvhauxti .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3081,15 +3069,15 @@ Important
   padding-right: 4px;
 }
 
-#dqfwfyxbzd .gt_column_spanner_outer:first-child {
+#kqtvhauxti .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#dqfwfyxbzd .gt_column_spanner_outer:last-child {
+#kqtvhauxti .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#dqfwfyxbzd .gt_column_spanner {
+#kqtvhauxti .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -3101,11 +3089,11 @@ Important
   width: 100%;
 }
 
-#dqfwfyxbzd .gt_spanner_row {
+#kqtvhauxti .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#dqfwfyxbzd .gt_group_heading {
+#kqtvhauxti .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3131,7 +3119,7 @@ Important
   text-align: left;
 }
 
-#dqfwfyxbzd .gt_empty_group_heading {
+#kqtvhauxti .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -3146,15 +3134,15 @@ Important
   vertical-align: middle;
 }
 
-#dqfwfyxbzd .gt_from_md > :first-child {
+#kqtvhauxti .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#dqfwfyxbzd .gt_from_md > :last-child {
+#kqtvhauxti .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#dqfwfyxbzd .gt_row {
+#kqtvhauxti .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3173,7 +3161,7 @@ Important
   overflow-x: hidden;
 }
 
-#dqfwfyxbzd .gt_stub {
+#kqtvhauxti .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3186,7 +3174,7 @@ Important
   padding-right: 5px;
 }
 
-#dqfwfyxbzd .gt_stub_row_group {
+#kqtvhauxti .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3200,15 +3188,15 @@ Important
   vertical-align: top;
 }
 
-#dqfwfyxbzd .gt_row_group_first td {
+#kqtvhauxti .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#dqfwfyxbzd .gt_row_group_first th {
+#kqtvhauxti .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#dqfwfyxbzd .gt_summary_row {
+#kqtvhauxti .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3218,16 +3206,16 @@ Important
   padding-right: 5px;
 }
 
-#dqfwfyxbzd .gt_first_summary_row {
+#kqtvhauxti .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#dqfwfyxbzd .gt_first_summary_row.thick {
+#kqtvhauxti .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#dqfwfyxbzd .gt_last_summary_row {
+#kqtvhauxti .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3237,7 +3225,7 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#dqfwfyxbzd .gt_grand_summary_row {
+#kqtvhauxti .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3247,7 +3235,7 @@ Important
   padding-right: 5px;
 }
 
-#dqfwfyxbzd .gt_first_grand_summary_row {
+#kqtvhauxti .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3257,7 +3245,7 @@ Important
   border-top-color: #D3D3D3;
 }
 
-#dqfwfyxbzd .gt_last_grand_summary_row_top {
+#kqtvhauxti .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3267,11 +3255,11 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#dqfwfyxbzd .gt_striped {
+#kqtvhauxti .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#dqfwfyxbzd .gt_table_body {
+#kqtvhauxti .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3280,7 +3268,7 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#dqfwfyxbzd .gt_footnotes {
+#kqtvhauxti .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3294,7 +3282,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#dqfwfyxbzd .gt_footnote {
+#kqtvhauxti .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -3303,7 +3291,7 @@ Important
   padding-right: 5px;
 }
 
-#dqfwfyxbzd .gt_sourcenotes {
+#kqtvhauxti .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3317,7 +3305,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#dqfwfyxbzd .gt_sourcenote {
+#kqtvhauxti .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -3325,72 +3313,72 @@ Important
   padding-right: 5px;
 }
 
-#dqfwfyxbzd .gt_left {
+#kqtvhauxti .gt_left {
   text-align: left;
 }
 
-#dqfwfyxbzd .gt_center {
+#kqtvhauxti .gt_center {
   text-align: center;
 }
 
-#dqfwfyxbzd .gt_right {
+#kqtvhauxti .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#dqfwfyxbzd .gt_font_normal {
+#kqtvhauxti .gt_font_normal {
   font-weight: normal;
 }
 
-#dqfwfyxbzd .gt_font_bold {
+#kqtvhauxti .gt_font_bold {
   font-weight: bold;
 }
 
-#dqfwfyxbzd .gt_font_italic {
+#kqtvhauxti .gt_font_italic {
   font-style: italic;
 }
 
-#dqfwfyxbzd .gt_super {
+#kqtvhauxti .gt_super {
   font-size: 65%;
 }
 
-#dqfwfyxbzd .gt_footnote_marks {
+#kqtvhauxti .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#dqfwfyxbzd .gt_asterisk {
+#kqtvhauxti .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#dqfwfyxbzd .gt_indent_1 {
+#kqtvhauxti .gt_indent_1 {
   text-indent: 5px;
 }
 
-#dqfwfyxbzd .gt_indent_2 {
+#kqtvhauxti .gt_indent_2 {
   text-indent: 10px;
 }
 
-#dqfwfyxbzd .gt_indent_3 {
+#kqtvhauxti .gt_indent_3 {
   text-indent: 15px;
 }
 
-#dqfwfyxbzd .gt_indent_4 {
+#kqtvhauxti .gt_indent_4 {
   text-indent: 20px;
 }
 
-#dqfwfyxbzd .gt_indent_5 {
+#kqtvhauxti .gt_indent_5 {
   text-indent: 25px;
 }
 
-#dqfwfyxbzd .katex-display {
+#kqtvhauxti .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#dqfwfyxbzd div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#kqtvhauxti div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -3611,10 +3599,10 @@ Note
 </div>
 <div id="callout-4" class="callout-4-contents callout-collapse collapse show">
 <div class="callout-body-container callout-body">
-<p>Sur les 43179 recensés on dénombre :</p>
+<p>Sur les 43218 recensés on dénombre :</p>
 <ul>
-<li>24168 emails différents,</li>
-<li>4873 serveurs de messagerie différents,</li>
+<li>24186 emails différents,</li>
+<li>4876 serveurs de messagerie différents,</li>
 <li>184 TLD différents,</li>
 </ul>
 </div>
@@ -3630,7 +3618,7 @@ Note
 <span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarize</span>(<span class="at">email_per_pkg =</span> <span class="fu">n</span>(), <span class="at">.by =</span> <span class="st">"Package"</span>) <span class="sc">|&gt;</span>  </span>
 <span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(email_per_pkg)) <span class="sc">|&gt;</span></span>
 <span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="at">n =</span> <span class="dv">20</span>)</span>
-<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; # A tibble: 23,036 × 2</span></span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; # A tibble: 23,055 × 2</span></span>
 <span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;    Package         email_per_pkg</span></span>
 <span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;    &lt;chr&gt;                   &lt;int&gt;</span></span>
 <span id="cb19-8"><a href="#cb19-8" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;  1 mlpack                    152</span></span>
@@ -3653,7 +3641,7 @@ Note
 <span id="cb19-25"><a href="#cb19-25" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; 18 EpiNow2                    20</span></span>
 <span id="cb19-26"><a href="#cb19-26" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; 19 shinyscholar               20</span></span>
 <span id="cb19-27"><a href="#cb19-27" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; 20 tmap                       20</span></span>
-<span id="cb19-28"><a href="#cb19-28" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; # ℹ 23,016 more rows</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb19-28"><a href="#cb19-28" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; # ℹ 23,035 more rows</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
 <section id="classement-par-occurrences-demails" class="level3" data-number="14.2">
@@ -3675,23 +3663,23 @@ Note
 <span id="cb20-14"><a href="#cb20-14" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb20-15"><a href="#cb20-15" aria-hidden="true" tabindex="-1"></a>gt_email_occurrences</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="crajlyqzrr" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#crajlyqzrr table {
+<div id="zgqjcxlqhf" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#zgqjcxlqhf table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#crajlyqzrr thead, #crajlyqzrr tbody, #crajlyqzrr tfoot, #crajlyqzrr tr, #crajlyqzrr td, #crajlyqzrr th {
+#zgqjcxlqhf thead, #zgqjcxlqhf tbody, #zgqjcxlqhf tfoot, #zgqjcxlqhf tr, #zgqjcxlqhf td, #zgqjcxlqhf th {
   border-style: none;
 }
 
-#crajlyqzrr p {
+#zgqjcxlqhf p {
   margin: 0;
   padding: 0;
 }
 
-#crajlyqzrr .gt_table {
+#zgqjcxlqhf .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -3717,12 +3705,12 @@ Note
   border-left-color: #D3D3D3;
 }
 
-#crajlyqzrr .gt_caption {
+#zgqjcxlqhf .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#crajlyqzrr .gt_title {
+#zgqjcxlqhf .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -3734,7 +3722,7 @@ Note
   border-bottom-width: 0;
 }
 
-#crajlyqzrr .gt_subtitle {
+#zgqjcxlqhf .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -3746,7 +3734,7 @@ Note
   border-top-width: 0;
 }
 
-#crajlyqzrr .gt_heading {
+#zgqjcxlqhf .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -3758,13 +3746,13 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#crajlyqzrr .gt_bottom_border {
+#zgqjcxlqhf .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#crajlyqzrr .gt_col_headings {
+#zgqjcxlqhf .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3779,7 +3767,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#crajlyqzrr .gt_col_heading {
+#zgqjcxlqhf .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3799,7 +3787,7 @@ Note
   overflow-x: hidden;
 }
 
-#crajlyqzrr .gt_column_spanner_outer {
+#zgqjcxlqhf .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3811,15 +3799,15 @@ Note
   padding-right: 4px;
 }
 
-#crajlyqzrr .gt_column_spanner_outer:first-child {
+#zgqjcxlqhf .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#crajlyqzrr .gt_column_spanner_outer:last-child {
+#zgqjcxlqhf .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#crajlyqzrr .gt_column_spanner {
+#zgqjcxlqhf .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -3831,11 +3819,11 @@ Note
   width: 100%;
 }
 
-#crajlyqzrr .gt_spanner_row {
+#zgqjcxlqhf .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#crajlyqzrr .gt_group_heading {
+#zgqjcxlqhf .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3861,7 +3849,7 @@ Note
   text-align: left;
 }
 
-#crajlyqzrr .gt_empty_group_heading {
+#zgqjcxlqhf .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -3876,15 +3864,15 @@ Note
   vertical-align: middle;
 }
 
-#crajlyqzrr .gt_from_md > :first-child {
+#zgqjcxlqhf .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#crajlyqzrr .gt_from_md > :last-child {
+#zgqjcxlqhf .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#crajlyqzrr .gt_row {
+#zgqjcxlqhf .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3903,7 +3891,7 @@ Note
   overflow-x: hidden;
 }
 
-#crajlyqzrr .gt_stub {
+#zgqjcxlqhf .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3916,7 +3904,7 @@ Note
   padding-right: 5px;
 }
 
-#crajlyqzrr .gt_stub_row_group {
+#zgqjcxlqhf .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3930,15 +3918,15 @@ Note
   vertical-align: top;
 }
 
-#crajlyqzrr .gt_row_group_first td {
+#zgqjcxlqhf .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#crajlyqzrr .gt_row_group_first th {
+#zgqjcxlqhf .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#crajlyqzrr .gt_summary_row {
+#zgqjcxlqhf .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3948,16 +3936,16 @@ Note
   padding-right: 5px;
 }
 
-#crajlyqzrr .gt_first_summary_row {
+#zgqjcxlqhf .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#crajlyqzrr .gt_first_summary_row.thick {
+#zgqjcxlqhf .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#crajlyqzrr .gt_last_summary_row {
+#zgqjcxlqhf .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3967,7 +3955,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#crajlyqzrr .gt_grand_summary_row {
+#zgqjcxlqhf .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3977,7 +3965,7 @@ Note
   padding-right: 5px;
 }
 
-#crajlyqzrr .gt_first_grand_summary_row {
+#zgqjcxlqhf .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3987,7 +3975,7 @@ Note
   border-top-color: #D3D3D3;
 }
 
-#crajlyqzrr .gt_last_grand_summary_row_top {
+#zgqjcxlqhf .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3997,11 +3985,11 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#crajlyqzrr .gt_striped {
+#zgqjcxlqhf .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#crajlyqzrr .gt_table_body {
+#zgqjcxlqhf .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -4010,7 +3998,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#crajlyqzrr .gt_footnotes {
+#zgqjcxlqhf .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -4024,7 +4012,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#crajlyqzrr .gt_footnote {
+#zgqjcxlqhf .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -4033,7 +4021,7 @@ Note
   padding-right: 5px;
 }
 
-#crajlyqzrr .gt_sourcenotes {
+#zgqjcxlqhf .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -4047,7 +4035,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#crajlyqzrr .gt_sourcenote {
+#zgqjcxlqhf .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -4055,72 +4043,72 @@ Note
   padding-right: 5px;
 }
 
-#crajlyqzrr .gt_left {
+#zgqjcxlqhf .gt_left {
   text-align: left;
 }
 
-#crajlyqzrr .gt_center {
+#zgqjcxlqhf .gt_center {
   text-align: center;
 }
 
-#crajlyqzrr .gt_right {
+#zgqjcxlqhf .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#crajlyqzrr .gt_font_normal {
+#zgqjcxlqhf .gt_font_normal {
   font-weight: normal;
 }
 
-#crajlyqzrr .gt_font_bold {
+#zgqjcxlqhf .gt_font_bold {
   font-weight: bold;
 }
 
-#crajlyqzrr .gt_font_italic {
+#zgqjcxlqhf .gt_font_italic {
   font-style: italic;
 }
 
-#crajlyqzrr .gt_super {
+#zgqjcxlqhf .gt_super {
   font-size: 65%;
 }
 
-#crajlyqzrr .gt_footnote_marks {
+#zgqjcxlqhf .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#crajlyqzrr .gt_asterisk {
+#zgqjcxlqhf .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#crajlyqzrr .gt_indent_1 {
+#zgqjcxlqhf .gt_indent_1 {
   text-indent: 5px;
 }
 
-#crajlyqzrr .gt_indent_2 {
+#zgqjcxlqhf .gt_indent_2 {
   text-indent: 10px;
 }
 
-#crajlyqzrr .gt_indent_3 {
+#zgqjcxlqhf .gt_indent_3 {
   text-indent: 15px;
 }
 
-#crajlyqzrr .gt_indent_4 {
+#zgqjcxlqhf .gt_indent_4 {
   text-indent: 20px;
 }
 
-#crajlyqzrr .gt_indent_5 {
+#zgqjcxlqhf .gt_indent_5 {
   text-indent: 25px;
 }
 
-#crajlyqzrr .katex-display {
+#zgqjcxlqhf .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#crajlyqzrr div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#zgqjcxlqhf div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -4237,7 +4225,7 @@ Note
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="email">michellang@gmail.com</td>
-<td class="gt_row gt_right" headers="n">37</td>
+<td class="gt_row gt_right" headers="n">38</td>
 </tr>
 <tr class="even">
 <td class="gt_row gt_left" headers="email">ggb11111111@163.com</td>
@@ -4293,7 +4281,7 @@ Note
 </tr>
 </tbody><tfoot>
 <tr class="gt_footnotes odd">
-<td colspan="2" class="gt_footnote"><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span> Données valables pour le 2026-12-14</td>
+<td colspan="2" class="gt_footnote"><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span> Données valables pour le 2026-12-15</td>
 </tr>
 </tfoot>
 
@@ -4336,7 +4324,7 @@ Note
 <span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a>eq<span class="sc">$</span>coefficients</span>
 <span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; (Intercept)      log(n) </span></span>
-<span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;    9.525133   -2.399879</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;    9.505130   -2.380779</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="true" aria-label="Toggle callout">
@@ -4352,7 +4340,7 @@ Note
 <div class="callout-body-container callout-body">
 <p>Soit <code>n</code> le nombre d’occurrences d’un email</p>
 <p>Soit <code>freq</code> le nombre d’emails apparaissant avec cette occurrence <code>n</code></p>
-<p>On a <span class="math display">\[\ln(freq) = a \times \ln(n) + b\]</span> Soit <span class="math display">\[e^{\ln(freq)} = e^{a \times \ln(n)} \times e^b\]</span> Soit <span class="math display">\[freq = e^{\ln(n^a)} \times e^b\]</span> Soit <span class="math display">\[freq = n^a \times e^b\]</span> avec <span class="math inline">\(a =\)</span> -2.3998789 et <span class="math inline">\(b =\)</span> 9.5251329</p>
+<p>On a <span class="math display">\[\ln(freq) = a \times \ln(n) + b\]</span> Soit <span class="math display">\[e^{\ln(freq)} = e^{a \times \ln(n)} \times e^b\]</span> Soit <span class="math display">\[freq = e^{\ln(n^a)} \times e^b\]</span> Soit <span class="math display">\[freq = n^a \times e^b\]</span> avec <span class="math inline">\(a =\)</span> -2.3807788 et <span class="math inline">\(b =\)</span> 9.5051305</p>
 </div>
 </div>
 </div>
@@ -4382,23 +4370,23 @@ Note
 <span id="cb23-17"><a href="#cb23-17" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb23-18"><a href="#cb23-18" aria-hidden="true" tabindex="-1"></a>gt_mail_server_occurrences</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="ogeraampaq" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#ogeraampaq table {
+<div id="uaqlqwleij" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#uaqlqwleij table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#ogeraampaq thead, #ogeraampaq tbody, #ogeraampaq tfoot, #ogeraampaq tr, #ogeraampaq td, #ogeraampaq th {
+#uaqlqwleij thead, #uaqlqwleij tbody, #uaqlqwleij tfoot, #uaqlqwleij tr, #uaqlqwleij td, #uaqlqwleij th {
   border-style: none;
 }
 
-#ogeraampaq p {
+#uaqlqwleij p {
   margin: 0;
   padding: 0;
 }
 
-#ogeraampaq .gt_table {
+#uaqlqwleij .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -4424,12 +4412,12 @@ Note
   border-left-color: #D3D3D3;
 }
 
-#ogeraampaq .gt_caption {
+#uaqlqwleij .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#ogeraampaq .gt_title {
+#uaqlqwleij .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -4441,7 +4429,7 @@ Note
   border-bottom-width: 0;
 }
 
-#ogeraampaq .gt_subtitle {
+#uaqlqwleij .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -4453,7 +4441,7 @@ Note
   border-top-width: 0;
 }
 
-#ogeraampaq .gt_heading {
+#uaqlqwleij .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -4465,13 +4453,13 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#ogeraampaq .gt_bottom_border {
+#uaqlqwleij .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#ogeraampaq .gt_col_headings {
+#uaqlqwleij .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -4486,7 +4474,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#ogeraampaq .gt_col_heading {
+#uaqlqwleij .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4506,7 +4494,7 @@ Note
   overflow-x: hidden;
 }
 
-#ogeraampaq .gt_column_spanner_outer {
+#uaqlqwleij .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4518,15 +4506,15 @@ Note
   padding-right: 4px;
 }
 
-#ogeraampaq .gt_column_spanner_outer:first-child {
+#uaqlqwleij .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#ogeraampaq .gt_column_spanner_outer:last-child {
+#uaqlqwleij .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#ogeraampaq .gt_column_spanner {
+#uaqlqwleij .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -4538,11 +4526,11 @@ Note
   width: 100%;
 }
 
-#ogeraampaq .gt_spanner_row {
+#uaqlqwleij .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#ogeraampaq .gt_group_heading {
+#uaqlqwleij .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4568,7 +4556,7 @@ Note
   text-align: left;
 }
 
-#ogeraampaq .gt_empty_group_heading {
+#uaqlqwleij .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -4583,15 +4571,15 @@ Note
   vertical-align: middle;
 }
 
-#ogeraampaq .gt_from_md > :first-child {
+#uaqlqwleij .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#ogeraampaq .gt_from_md > :last-child {
+#uaqlqwleij .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#ogeraampaq .gt_row {
+#uaqlqwleij .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4610,7 +4598,7 @@ Note
   overflow-x: hidden;
 }
 
-#ogeraampaq .gt_stub {
+#uaqlqwleij .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4623,7 +4611,7 @@ Note
   padding-right: 5px;
 }
 
-#ogeraampaq .gt_stub_row_group {
+#uaqlqwleij .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4637,15 +4625,15 @@ Note
   vertical-align: top;
 }
 
-#ogeraampaq .gt_row_group_first td {
+#uaqlqwleij .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#ogeraampaq .gt_row_group_first th {
+#uaqlqwleij .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#ogeraampaq .gt_summary_row {
+#uaqlqwleij .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -4655,16 +4643,16 @@ Note
   padding-right: 5px;
 }
 
-#ogeraampaq .gt_first_summary_row {
+#uaqlqwleij .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#ogeraampaq .gt_first_summary_row.thick {
+#uaqlqwleij .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#ogeraampaq .gt_last_summary_row {
+#uaqlqwleij .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4674,7 +4662,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#ogeraampaq .gt_grand_summary_row {
+#uaqlqwleij .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -4684,7 +4672,7 @@ Note
   padding-right: 5px;
 }
 
-#ogeraampaq .gt_first_grand_summary_row {
+#uaqlqwleij .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4694,7 +4682,7 @@ Note
   border-top-color: #D3D3D3;
 }
 
-#ogeraampaq .gt_last_grand_summary_row_top {
+#uaqlqwleij .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4704,11 +4692,11 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#ogeraampaq .gt_striped {
+#uaqlqwleij .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#ogeraampaq .gt_table_body {
+#uaqlqwleij .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -4717,7 +4705,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#ogeraampaq .gt_footnotes {
+#uaqlqwleij .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -4731,7 +4719,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#ogeraampaq .gt_footnote {
+#uaqlqwleij .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -4740,7 +4728,7 @@ Note
   padding-right: 5px;
 }
 
-#ogeraampaq .gt_sourcenotes {
+#uaqlqwleij .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -4754,7 +4742,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#ogeraampaq .gt_sourcenote {
+#uaqlqwleij .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -4762,72 +4750,72 @@ Note
   padding-right: 5px;
 }
 
-#ogeraampaq .gt_left {
+#uaqlqwleij .gt_left {
   text-align: left;
 }
 
-#ogeraampaq .gt_center {
+#uaqlqwleij .gt_center {
   text-align: center;
 }
 
-#ogeraampaq .gt_right {
+#uaqlqwleij .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#ogeraampaq .gt_font_normal {
+#uaqlqwleij .gt_font_normal {
   font-weight: normal;
 }
 
-#ogeraampaq .gt_font_bold {
+#uaqlqwleij .gt_font_bold {
   font-weight: bold;
 }
 
-#ogeraampaq .gt_font_italic {
+#uaqlqwleij .gt_font_italic {
   font-style: italic;
 }
 
-#ogeraampaq .gt_super {
+#uaqlqwleij .gt_super {
   font-size: 65%;
 }
 
-#ogeraampaq .gt_footnote_marks {
+#uaqlqwleij .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#ogeraampaq .gt_asterisk {
+#uaqlqwleij .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#ogeraampaq .gt_indent_1 {
+#uaqlqwleij .gt_indent_1 {
   text-indent: 5px;
 }
 
-#ogeraampaq .gt_indent_2 {
+#uaqlqwleij .gt_indent_2 {
   text-indent: 10px;
 }
 
-#ogeraampaq .gt_indent_3 {
+#uaqlqwleij .gt_indent_3 {
   text-indent: 15px;
 }
 
-#ogeraampaq .gt_indent_4 {
+#uaqlqwleij .gt_indent_4 {
   text-indent: 20px;
 }
 
-#ogeraampaq .gt_indent_5 {
+#uaqlqwleij .gt_indent_5 {
   text-indent: 25px;
 }
 
-#ogeraampaq .katex-display {
+#uaqlqwleij .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#ogeraampaq div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#uaqlqwleij div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -4848,7 +4836,7 @@ Note
 <tbody class="gt_table_body">
 <tr class="odd">
 <td class="gt_row gt_left" headers="email_domain">gmail.com</td>
-<td class="gt_row gt_right" headers="n">7097</td>
+<td class="gt_row gt_right" headers="n">7106</td>
 </tr>
 <tr class="even">
 <td class="gt_row gt_left" headers="email_domain">hotmail.com</td>
@@ -4856,7 +4844,7 @@ Note
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="email_domain">outlook.com</td>
-<td class="gt_row gt_right" headers="n">209</td>
+<td class="gt_row gt_right" headers="n">210</td>
 </tr>
 <tr class="even">
 <td class="gt_row gt_left" headers="email_domain">umich.edu</td>
@@ -4936,7 +4924,7 @@ Note
 </tr>
 </tbody><tfoot>
 <tr class="gt_footnotes odd">
-<td colspan="2" class="gt_footnote"><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span> Données valables pour le 2026-12-14</td>
+<td colspan="2" class="gt_footnote"><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span> Données valables pour le 2026-12-15</td>
 </tr>
 </tfoot>
 
@@ -4967,23 +4955,23 @@ Note
 <span id="cb24-16"><a href="#cb24-16" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb24-17"><a href="#cb24-17" aria-hidden="true" tabindex="-1"></a>gt_TLD_occurrences</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="eyxtbvpslv" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#eyxtbvpslv table {
+<div id="uclcejkygt" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#uclcejkygt table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#eyxtbvpslv thead, #eyxtbvpslv tbody, #eyxtbvpslv tfoot, #eyxtbvpslv tr, #eyxtbvpslv td, #eyxtbvpslv th {
+#uclcejkygt thead, #uclcejkygt tbody, #uclcejkygt tfoot, #uclcejkygt tr, #uclcejkygt td, #uclcejkygt th {
   border-style: none;
 }
 
-#eyxtbvpslv p {
+#uclcejkygt p {
   margin: 0;
   padding: 0;
 }
 
-#eyxtbvpslv .gt_table {
+#uclcejkygt .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -5009,12 +4997,12 @@ Note
   border-left-color: #D3D3D3;
 }
 
-#eyxtbvpslv .gt_caption {
+#uclcejkygt .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#eyxtbvpslv .gt_title {
+#uclcejkygt .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -5026,7 +5014,7 @@ Note
   border-bottom-width: 0;
 }
 
-#eyxtbvpslv .gt_subtitle {
+#uclcejkygt .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -5038,7 +5026,7 @@ Note
   border-top-width: 0;
 }
 
-#eyxtbvpslv .gt_heading {
+#uclcejkygt .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -5050,13 +5038,13 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#eyxtbvpslv .gt_bottom_border {
+#uclcejkygt .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#eyxtbvpslv .gt_col_headings {
+#uclcejkygt .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -5071,7 +5059,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#eyxtbvpslv .gt_col_heading {
+#uclcejkygt .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -5091,7 +5079,7 @@ Note
   overflow-x: hidden;
 }
 
-#eyxtbvpslv .gt_column_spanner_outer {
+#uclcejkygt .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -5103,15 +5091,15 @@ Note
   padding-right: 4px;
 }
 
-#eyxtbvpslv .gt_column_spanner_outer:first-child {
+#uclcejkygt .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#eyxtbvpslv .gt_column_spanner_outer:last-child {
+#uclcejkygt .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#eyxtbvpslv .gt_column_spanner {
+#uclcejkygt .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -5123,11 +5111,11 @@ Note
   width: 100%;
 }
 
-#eyxtbvpslv .gt_spanner_row {
+#uclcejkygt .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#eyxtbvpslv .gt_group_heading {
+#uclcejkygt .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5153,7 +5141,7 @@ Note
   text-align: left;
 }
 
-#eyxtbvpslv .gt_empty_group_heading {
+#uclcejkygt .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -5168,15 +5156,15 @@ Note
   vertical-align: middle;
 }
 
-#eyxtbvpslv .gt_from_md > :first-child {
+#uclcejkygt .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#eyxtbvpslv .gt_from_md > :last-child {
+#uclcejkygt .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#eyxtbvpslv .gt_row {
+#uclcejkygt .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5195,7 +5183,7 @@ Note
   overflow-x: hidden;
 }
 
-#eyxtbvpslv .gt_stub {
+#uclcejkygt .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -5208,7 +5196,7 @@ Note
   padding-right: 5px;
 }
 
-#eyxtbvpslv .gt_stub_row_group {
+#uclcejkygt .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -5222,15 +5210,15 @@ Note
   vertical-align: top;
 }
 
-#eyxtbvpslv .gt_row_group_first td {
+#uclcejkygt .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#eyxtbvpslv .gt_row_group_first th {
+#uclcejkygt .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#eyxtbvpslv .gt_summary_row {
+#uclcejkygt .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -5240,16 +5228,16 @@ Note
   padding-right: 5px;
 }
 
-#eyxtbvpslv .gt_first_summary_row {
+#uclcejkygt .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#eyxtbvpslv .gt_first_summary_row.thick {
+#uclcejkygt .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#eyxtbvpslv .gt_last_summary_row {
+#uclcejkygt .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5259,7 +5247,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#eyxtbvpslv .gt_grand_summary_row {
+#uclcejkygt .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -5269,7 +5257,7 @@ Note
   padding-right: 5px;
 }
 
-#eyxtbvpslv .gt_first_grand_summary_row {
+#uclcejkygt .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5279,7 +5267,7 @@ Note
   border-top-color: #D3D3D3;
 }
 
-#eyxtbvpslv .gt_last_grand_summary_row_top {
+#uclcejkygt .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5289,11 +5277,11 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#eyxtbvpslv .gt_striped {
+#uclcejkygt .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#eyxtbvpslv .gt_table_body {
+#uclcejkygt .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -5302,7 +5290,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#eyxtbvpslv .gt_footnotes {
+#uclcejkygt .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -5316,7 +5304,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#eyxtbvpslv .gt_footnote {
+#uclcejkygt .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -5325,7 +5313,7 @@ Note
   padding-right: 5px;
 }
 
-#eyxtbvpslv .gt_sourcenotes {
+#uclcejkygt .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -5339,7 +5327,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#eyxtbvpslv .gt_sourcenote {
+#uclcejkygt .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -5347,72 +5335,72 @@ Note
   padding-right: 5px;
 }
 
-#eyxtbvpslv .gt_left {
+#uclcejkygt .gt_left {
   text-align: left;
 }
 
-#eyxtbvpslv .gt_center {
+#uclcejkygt .gt_center {
   text-align: center;
 }
 
-#eyxtbvpslv .gt_right {
+#uclcejkygt .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#eyxtbvpslv .gt_font_normal {
+#uclcejkygt .gt_font_normal {
   font-weight: normal;
 }
 
-#eyxtbvpslv .gt_font_bold {
+#uclcejkygt .gt_font_bold {
   font-weight: bold;
 }
 
-#eyxtbvpslv .gt_font_italic {
+#uclcejkygt .gt_font_italic {
   font-style: italic;
 }
 
-#eyxtbvpslv .gt_super {
+#uclcejkygt .gt_super {
   font-size: 65%;
 }
 
-#eyxtbvpslv .gt_footnote_marks {
+#uclcejkygt .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#eyxtbvpslv .gt_asterisk {
+#uclcejkygt .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#eyxtbvpslv .gt_indent_1 {
+#uclcejkygt .gt_indent_1 {
   text-indent: 5px;
 }
 
-#eyxtbvpslv .gt_indent_2 {
+#uclcejkygt .gt_indent_2 {
   text-indent: 10px;
 }
 
-#eyxtbvpslv .gt_indent_3 {
+#uclcejkygt .gt_indent_3 {
   text-indent: 15px;
 }
 
-#eyxtbvpslv .gt_indent_4 {
+#uclcejkygt .gt_indent_4 {
   text-indent: 20px;
 }
 
-#eyxtbvpslv .gt_indent_5 {
+#uclcejkygt .gt_indent_5 {
   text-indent: 25px;
 }
 
-#eyxtbvpslv .katex-display {
+#uclcejkygt .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#eyxtbvpslv div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#uclcejkygt div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -5433,7 +5421,7 @@ Note
 <tbody class="gt_table_body">
 <tr class="odd">
 <td class="gt_row gt_left" headers="tld">com</td>
-<td class="gt_row gt_right" headers="n">9570</td>
+<td class="gt_row gt_right" headers="n">9582</td>
 </tr>
 <tr class="even">
 <td class="gt_row gt_left" headers="tld">edu</td>
@@ -5449,11 +5437,11 @@ Note
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="tld">fr</td>
-<td class="gt_row gt_right" headers="n">773</td>
+<td class="gt_row gt_right" headers="n">774</td>
 </tr>
 <tr class="even">
 <td class="gt_row gt_left" headers="tld">org</td>
-<td class="gt_row gt_right" headers="n">750</td>
+<td class="gt_row gt_right" headers="n">751</td>
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="tld">ca</td>
@@ -5461,7 +5449,7 @@ Note
 </tr>
 <tr class="even">
 <td class="gt_row gt_left" headers="tld">es</td>
-<td class="gt_row gt_right" headers="n">463</td>
+<td class="gt_row gt_right" headers="n">465</td>
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="tld">it</td>
@@ -5481,7 +5469,7 @@ Note
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="tld">br</td>
-<td class="gt_row gt_right" headers="n">343</td>
+<td class="gt_row gt_right" headers="n">344</td>
 </tr>
 <tr class="even">
 <td class="gt_row gt_left" headers="tld">cn</td>
@@ -5529,7 +5517,7 @@ Note
 </tr>
 </tbody><tfoot>
 <tr class="gt_footnotes odd">
-<td colspan="2" class="gt_footnote"><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span> Données valables pour le 2026-12-14</td>
+<td colspan="2" class="gt_footnote"><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span> Données valables pour le 2026-12-15</td>
 </tr>
 </tfoot>
 
@@ -5606,7 +5594,7 @@ Note
 <span id="cb27-13"><a href="#cb27-13" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb27-14"><a href="#cb27-14" aria-hidden="true" tabindex="-1"></a>tld_id <span class="ot">&lt;-</span> <span class="st">"fr"</span></span>
 <span id="cb27-15"><a href="#cb27-15" aria-hidden="true" tabindex="-1"></a><span class="fu">find_pkgs_by_tld</span>(tld_id) <span class="sc">|&gt;</span> <span class="fu">length</span>()</span>
-<span id="cb27-16"><a href="#cb27-16" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] 884</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb27-16"><a href="#cb27-16" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] 885</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 
 
