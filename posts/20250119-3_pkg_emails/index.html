@@ -233,7 +233,7 @@ window.Quarto = {
   <li><a href="#evaluation-du-nombre-maximal-de-mails-présents-dans-la-colonne-authorsr" id="toc-evaluation-du-nombre-maximal-de-mails-présents-dans-la-colonne-authorsr" class="nav-link" data-scroll-target="#evaluation-du-nombre-maximal-de-mails-présents-dans-la-colonne-authorsr"><span class="header-section-number">3</span> Evaluation du nombre maximal de mails présents dans la colonne <code>Authors@R</code></a></li>
   <li><a href="#extraction-des-emails" id="toc-extraction-des-emails" class="nav-link" data-scroll-target="#extraction-des-emails"><span class="header-section-number">4</span> Extraction des emails</a></li>
   <li><a href="#récupération-du-nombre-de-lignes-pour-chacune-des-matrices" id="toc-récupération-du-nombre-de-lignes-pour-chacune-des-matrices" class="nav-link" data-scroll-target="#récupération-du-nombre-de-lignes-pour-chacune-des-matrices"><span class="header-section-number">5</span> Récupération du nombre de lignes pour chacune des matrices</a></li>
-  <li><a href="#transformation-des-26206-matrices-en-une-seule-matrice" id="toc-transformation-des-26206-matrices-en-une-seule-matrice" class="nav-link" data-scroll-target="#transformation-des-26206-matrices-en-une-seule-matrice"><span class="header-section-number">6</span> Transformation des 26206 matrices en une seule matrice</a></li>
+  <li><a href="#transformation-des-26220-matrices-en-une-seule-matrice" id="toc-transformation-des-26220-matrices-en-une-seule-matrice" class="nav-link" data-scroll-target="#transformation-des-26220-matrices-en-une-seule-matrice"><span class="header-section-number">6</span> Transformation des 26220 matrices en une seule matrice</a></li>
   <li><a href="#ajout-des-champs-package-version-et-depends-mutation-en-tibble" id="toc-ajout-des-champs-package-version-et-depends-mutation-en-tibble" class="nav-link" data-scroll-target="#ajout-des-champs-package-version-et-depends-mutation-en-tibble"><span class="header-section-number">7</span> Ajout des champs <code>Package</code>, <code>Version</code> et <code>Depends</code> + mutation en <code>tibble</code></a></li>
   <li><a href="#création-dun-tibble-sans-les-emails-doublons" id="toc-création-dun-tibble-sans-les-emails-doublons" class="nav-link" data-scroll-target="#création-dun-tibble-sans-les-emails-doublons"><span class="header-section-number">8</span> Création d’un tibble sans les emails doublons</a></li>
   <li><a href="#comparatif-du-nombre-demails-trouvés-par-rapport-au-nombre-estimé" id="toc-comparatif-du-nombre-demails-trouvés-par-rapport-au-nombre-estimé" class="nav-link" data-scroll-target="#comparatif-du-nombre-demails-trouvés-par-rapport-au-nombre-estimé"><span class="header-section-number">9</span> Comparatif du nombre d’emails trouvés par rapport au nombre estimé</a>
@@ -358,23 +358,23 @@ Note
 <span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>pkg_version_non_unique</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="uqricoodgr" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#uqricoodgr table {
+<div id="vwwztpwywt" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#vwwztpwywt table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#uqricoodgr thead, #uqricoodgr tbody, #uqricoodgr tfoot, #uqricoodgr tr, #uqricoodgr td, #uqricoodgr th {
+#vwwztpwywt thead, #vwwztpwywt tbody, #vwwztpwywt tfoot, #vwwztpwywt tr, #vwwztpwywt td, #vwwztpwywt th {
   border-style: none;
 }
 
-#uqricoodgr p {
+#vwwztpwywt p {
   margin: 0;
   padding: 0;
 }
 
-#uqricoodgr .gt_table {
+#vwwztpwywt .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -400,12 +400,12 @@ Note
   border-left-color: #D3D3D3;
 }
 
-#uqricoodgr .gt_caption {
+#vwwztpwywt .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#uqricoodgr .gt_title {
+#vwwztpwywt .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -417,7 +417,7 @@ Note
   border-bottom-width: 0;
 }
 
-#uqricoodgr .gt_subtitle {
+#vwwztpwywt .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -429,7 +429,7 @@ Note
   border-top-width: 0;
 }
 
-#uqricoodgr .gt_heading {
+#vwwztpwywt .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -441,13 +441,13 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#uqricoodgr .gt_bottom_border {
+#vwwztpwywt .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#uqricoodgr .gt_col_headings {
+#vwwztpwywt .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -462,7 +462,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#uqricoodgr .gt_col_heading {
+#vwwztpwywt .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -482,7 +482,7 @@ Note
   overflow-x: hidden;
 }
 
-#uqricoodgr .gt_column_spanner_outer {
+#vwwztpwywt .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -494,15 +494,15 @@ Note
   padding-right: 4px;
 }
 
-#uqricoodgr .gt_column_spanner_outer:first-child {
+#vwwztpwywt .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#uqricoodgr .gt_column_spanner_outer:last-child {
+#vwwztpwywt .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#uqricoodgr .gt_column_spanner {
+#vwwztpwywt .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -514,11 +514,11 @@ Note
   width: 100%;
 }
 
-#uqricoodgr .gt_spanner_row {
+#vwwztpwywt .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#uqricoodgr .gt_group_heading {
+#vwwztpwywt .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -544,7 +544,7 @@ Note
   text-align: left;
 }
 
-#uqricoodgr .gt_empty_group_heading {
+#vwwztpwywt .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -559,15 +559,15 @@ Note
   vertical-align: middle;
 }
 
-#uqricoodgr .gt_from_md > :first-child {
+#vwwztpwywt .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#uqricoodgr .gt_from_md > :last-child {
+#vwwztpwywt .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#uqricoodgr .gt_row {
+#vwwztpwywt .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -586,7 +586,7 @@ Note
   overflow-x: hidden;
 }
 
-#uqricoodgr .gt_stub {
+#vwwztpwywt .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -599,7 +599,7 @@ Note
   padding-right: 5px;
 }
 
-#uqricoodgr .gt_stub_row_group {
+#vwwztpwywt .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -613,15 +613,15 @@ Note
   vertical-align: top;
 }
 
-#uqricoodgr .gt_row_group_first td {
+#vwwztpwywt .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#uqricoodgr .gt_row_group_first th {
+#vwwztpwywt .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#uqricoodgr .gt_summary_row {
+#vwwztpwywt .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -631,16 +631,16 @@ Note
   padding-right: 5px;
 }
 
-#uqricoodgr .gt_first_summary_row {
+#vwwztpwywt .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#uqricoodgr .gt_first_summary_row.thick {
+#vwwztpwywt .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#uqricoodgr .gt_last_summary_row {
+#vwwztpwywt .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -650,7 +650,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#uqricoodgr .gt_grand_summary_row {
+#vwwztpwywt .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -660,7 +660,7 @@ Note
   padding-right: 5px;
 }
 
-#uqricoodgr .gt_first_grand_summary_row {
+#vwwztpwywt .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -670,7 +670,7 @@ Note
   border-top-color: #D3D3D3;
 }
 
-#uqricoodgr .gt_last_grand_summary_row_top {
+#vwwztpwywt .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -680,11 +680,11 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#uqricoodgr .gt_striped {
+#vwwztpwywt .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#uqricoodgr .gt_table_body {
+#vwwztpwywt .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -693,7 +693,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#uqricoodgr .gt_footnotes {
+#vwwztpwywt .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -707,7 +707,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#uqricoodgr .gt_footnote {
+#vwwztpwywt .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -716,7 +716,7 @@ Note
   padding-right: 5px;
 }
 
-#uqricoodgr .gt_sourcenotes {
+#vwwztpwywt .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -730,7 +730,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#uqricoodgr .gt_sourcenote {
+#vwwztpwywt .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -738,72 +738,72 @@ Note
   padding-right: 5px;
 }
 
-#uqricoodgr .gt_left {
+#vwwztpwywt .gt_left {
   text-align: left;
 }
 
-#uqricoodgr .gt_center {
+#vwwztpwywt .gt_center {
   text-align: center;
 }
 
-#uqricoodgr .gt_right {
+#vwwztpwywt .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#uqricoodgr .gt_font_normal {
+#vwwztpwywt .gt_font_normal {
   font-weight: normal;
 }
 
-#uqricoodgr .gt_font_bold {
+#vwwztpwywt .gt_font_bold {
   font-weight: bold;
 }
 
-#uqricoodgr .gt_font_italic {
+#vwwztpwywt .gt_font_italic {
   font-style: italic;
 }
 
-#uqricoodgr .gt_super {
+#vwwztpwywt .gt_super {
   font-size: 65%;
 }
 
-#uqricoodgr .gt_footnote_marks {
+#vwwztpwywt .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#uqricoodgr .gt_asterisk {
+#vwwztpwywt .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#uqricoodgr .gt_indent_1 {
+#vwwztpwywt .gt_indent_1 {
   text-indent: 5px;
 }
 
-#uqricoodgr .gt_indent_2 {
+#vwwztpwywt .gt_indent_2 {
   text-indent: 10px;
 }
 
-#uqricoodgr .gt_indent_3 {
+#vwwztpwywt .gt_indent_3 {
   text-indent: 15px;
 }
 
-#uqricoodgr .gt_indent_4 {
+#vwwztpwywt .gt_indent_4 {
   text-indent: 20px;
 }
 
-#uqricoodgr .gt_indent_5 {
+#vwwztpwywt .gt_indent_5 {
   text-indent: 25px;
 }
 
-#uqricoodgr .katex-display {
+#vwwztpwywt .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#uqricoodgr div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#vwwztpwywt div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1051,7 +1051,7 @@ Important
 <span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>emails_total_estimated <span class="ot">&lt;-</span> emails_count_per_pkg <span class="sc">|&gt;</span> <span class="fu">sum</span>()</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
-<p>Le nombre d’adresses de messagerie possiblement exploitables correspond au nombre de symboles <code>@</code> présents dans l’ensemble des données de la colonne <code>Authors@R</code>, soit ici : <strong>43536</strong></p>
+<p>Le nombre d’adresses de messagerie possiblement exploitables correspond au nombre de symboles <code>@</code> présents dans l’ensemble des données de la colonne <code>Authors@R</code>, soit ici : <strong>43560</strong></p>
 </section>
 <section id="extraction-des-emails" class="level2" data-number="4">
 <h2 data-number="4" class="anchored" data-anchor-id="extraction-des-emails"><span class="header-section-number">4</span> Extraction des emails</h2>
@@ -1109,8 +1109,8 @@ Important
 <span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;  [76]  1  1  4  1  1  1  1  3  1  2  1  1  1  4  1  1  2  3  3  1  1  1  1  1  3</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="transformation-des-26206-matrices-en-une-seule-matrice" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="transformation-des-26206-matrices-en-une-seule-matrice"><span class="header-section-number">6</span> Transformation des 26206 matrices en une seule matrice</h2>
+<section id="transformation-des-26220-matrices-en-une-seule-matrice" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="transformation-des-26220-matrices-en-une-seule-matrice"><span class="header-section-number">6</span> Transformation des 26220 matrices en une seule matrice</h2>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>single_matrix <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, emails_in_authorsR)</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
@@ -1136,23 +1136,23 @@ Important
 <span id="cb10-15"><a href="#cb10-15" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb10-16"><a href="#cb10-16" aria-hidden="true" tabindex="-1"></a>tbl_all_emails_in_authorsR[<span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>, <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">4</span>, <span class="dv">5</span>)] <span class="sc">|&gt;</span> <span class="fu">gt</span>()</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="bnxphypgsw" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#bnxphypgsw table {
+<div id="snnxzryhba" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#snnxzryhba table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#bnxphypgsw thead, #bnxphypgsw tbody, #bnxphypgsw tfoot, #bnxphypgsw tr, #bnxphypgsw td, #bnxphypgsw th {
+#snnxzryhba thead, #snnxzryhba tbody, #snnxzryhba tfoot, #snnxzryhba tr, #snnxzryhba td, #snnxzryhba th {
   border-style: none;
 }
 
-#bnxphypgsw p {
+#snnxzryhba p {
   margin: 0;
   padding: 0;
 }
 
-#bnxphypgsw .gt_table {
+#snnxzryhba .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1178,12 +1178,12 @@ Important
   border-left-color: #D3D3D3;
 }
 
-#bnxphypgsw .gt_caption {
+#snnxzryhba .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#bnxphypgsw .gt_title {
+#snnxzryhba .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1195,7 +1195,7 @@ Important
   border-bottom-width: 0;
 }
 
-#bnxphypgsw .gt_subtitle {
+#snnxzryhba .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1207,7 +1207,7 @@ Important
   border-top-width: 0;
 }
 
-#bnxphypgsw .gt_heading {
+#snnxzryhba .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1219,13 +1219,13 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#bnxphypgsw .gt_bottom_border {
+#snnxzryhba .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#bnxphypgsw .gt_col_headings {
+#snnxzryhba .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1240,7 +1240,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#bnxphypgsw .gt_col_heading {
+#snnxzryhba .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1260,7 +1260,7 @@ Important
   overflow-x: hidden;
 }
 
-#bnxphypgsw .gt_column_spanner_outer {
+#snnxzryhba .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1272,15 +1272,15 @@ Important
   padding-right: 4px;
 }
 
-#bnxphypgsw .gt_column_spanner_outer:first-child {
+#snnxzryhba .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#bnxphypgsw .gt_column_spanner_outer:last-child {
+#snnxzryhba .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#bnxphypgsw .gt_column_spanner {
+#snnxzryhba .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1292,11 +1292,11 @@ Important
   width: 100%;
 }
 
-#bnxphypgsw .gt_spanner_row {
+#snnxzryhba .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#bnxphypgsw .gt_group_heading {
+#snnxzryhba .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1322,7 +1322,7 @@ Important
   text-align: left;
 }
 
-#bnxphypgsw .gt_empty_group_heading {
+#snnxzryhba .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1337,15 +1337,15 @@ Important
   vertical-align: middle;
 }
 
-#bnxphypgsw .gt_from_md > :first-child {
+#snnxzryhba .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#bnxphypgsw .gt_from_md > :last-child {
+#snnxzryhba .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#bnxphypgsw .gt_row {
+#snnxzryhba .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1364,7 +1364,7 @@ Important
   overflow-x: hidden;
 }
 
-#bnxphypgsw .gt_stub {
+#snnxzryhba .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1377,7 +1377,7 @@ Important
   padding-right: 5px;
 }
 
-#bnxphypgsw .gt_stub_row_group {
+#snnxzryhba .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1391,15 +1391,15 @@ Important
   vertical-align: top;
 }
 
-#bnxphypgsw .gt_row_group_first td {
+#snnxzryhba .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#bnxphypgsw .gt_row_group_first th {
+#snnxzryhba .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#bnxphypgsw .gt_summary_row {
+#snnxzryhba .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1409,16 +1409,16 @@ Important
   padding-right: 5px;
 }
 
-#bnxphypgsw .gt_first_summary_row {
+#snnxzryhba .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#bnxphypgsw .gt_first_summary_row.thick {
+#snnxzryhba .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#bnxphypgsw .gt_last_summary_row {
+#snnxzryhba .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1428,7 +1428,7 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#bnxphypgsw .gt_grand_summary_row {
+#snnxzryhba .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1438,7 +1438,7 @@ Important
   padding-right: 5px;
 }
 
-#bnxphypgsw .gt_first_grand_summary_row {
+#snnxzryhba .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1448,7 +1448,7 @@ Important
   border-top-color: #D3D3D3;
 }
 
-#bnxphypgsw .gt_last_grand_summary_row_top {
+#snnxzryhba .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1458,11 +1458,11 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#bnxphypgsw .gt_striped {
+#snnxzryhba .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#bnxphypgsw .gt_table_body {
+#snnxzryhba .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1471,7 +1471,7 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#bnxphypgsw .gt_footnotes {
+#snnxzryhba .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1485,7 +1485,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#bnxphypgsw .gt_footnote {
+#snnxzryhba .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1494,7 +1494,7 @@ Important
   padding-right: 5px;
 }
 
-#bnxphypgsw .gt_sourcenotes {
+#snnxzryhba .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1508,7 +1508,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#bnxphypgsw .gt_sourcenote {
+#snnxzryhba .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1516,72 +1516,72 @@ Important
   padding-right: 5px;
 }
 
-#bnxphypgsw .gt_left {
+#snnxzryhba .gt_left {
   text-align: left;
 }
 
-#bnxphypgsw .gt_center {
+#snnxzryhba .gt_center {
   text-align: center;
 }
 
-#bnxphypgsw .gt_right {
+#snnxzryhba .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#bnxphypgsw .gt_font_normal {
+#snnxzryhba .gt_font_normal {
   font-weight: normal;
 }
 
-#bnxphypgsw .gt_font_bold {
+#snnxzryhba .gt_font_bold {
   font-weight: bold;
 }
 
-#bnxphypgsw .gt_font_italic {
+#snnxzryhba .gt_font_italic {
   font-style: italic;
 }
 
-#bnxphypgsw .gt_super {
+#snnxzryhba .gt_super {
   font-size: 65%;
 }
 
-#bnxphypgsw .gt_footnote_marks {
+#snnxzryhba .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#bnxphypgsw .gt_asterisk {
+#snnxzryhba .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#bnxphypgsw .gt_indent_1 {
+#snnxzryhba .gt_indent_1 {
   text-indent: 5px;
 }
 
-#bnxphypgsw .gt_indent_2 {
+#snnxzryhba .gt_indent_2 {
   text-indent: 10px;
 }
 
-#bnxphypgsw .gt_indent_3 {
+#snnxzryhba .gt_indent_3 {
   text-indent: 15px;
 }
 
-#bnxphypgsw .gt_indent_4 {
+#snnxzryhba .gt_indent_4 {
   text-indent: 20px;
 }
 
-#bnxphypgsw .gt_indent_5 {
+#snnxzryhba .gt_indent_5 {
   text-indent: 25px;
 }
 
-#bnxphypgsw .katex-display {
+#snnxzryhba .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#bnxphypgsw div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#snnxzryhba div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1700,23 +1700,23 @@ Important
 <span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>summary_emails_per_pkg[<span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>, ] <span class="sc">|&gt;</span> <span class="fu">gt</span>() </span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="dqjoysjxft" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#dqjoysjxft table {
+<div id="nprysfibdx" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#nprysfibdx table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#dqjoysjxft thead, #dqjoysjxft tbody, #dqjoysjxft tfoot, #dqjoysjxft tr, #dqjoysjxft td, #dqjoysjxft th {
+#nprysfibdx thead, #nprysfibdx tbody, #nprysfibdx tfoot, #nprysfibdx tr, #nprysfibdx td, #nprysfibdx th {
   border-style: none;
 }
 
-#dqjoysjxft p {
+#nprysfibdx p {
   margin: 0;
   padding: 0;
 }
 
-#dqjoysjxft .gt_table {
+#nprysfibdx .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1742,12 +1742,12 @@ Important
   border-left-color: #D3D3D3;
 }
 
-#dqjoysjxft .gt_caption {
+#nprysfibdx .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#dqjoysjxft .gt_title {
+#nprysfibdx .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1759,7 +1759,7 @@ Important
   border-bottom-width: 0;
 }
 
-#dqjoysjxft .gt_subtitle {
+#nprysfibdx .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1771,7 +1771,7 @@ Important
   border-top-width: 0;
 }
 
-#dqjoysjxft .gt_heading {
+#nprysfibdx .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1783,13 +1783,13 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#dqjoysjxft .gt_bottom_border {
+#nprysfibdx .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#dqjoysjxft .gt_col_headings {
+#nprysfibdx .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1804,7 +1804,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#dqjoysjxft .gt_col_heading {
+#nprysfibdx .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1824,7 +1824,7 @@ Important
   overflow-x: hidden;
 }
 
-#dqjoysjxft .gt_column_spanner_outer {
+#nprysfibdx .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1836,15 +1836,15 @@ Important
   padding-right: 4px;
 }
 
-#dqjoysjxft .gt_column_spanner_outer:first-child {
+#nprysfibdx .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#dqjoysjxft .gt_column_spanner_outer:last-child {
+#nprysfibdx .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#dqjoysjxft .gt_column_spanner {
+#nprysfibdx .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1856,11 +1856,11 @@ Important
   width: 100%;
 }
 
-#dqjoysjxft .gt_spanner_row {
+#nprysfibdx .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#dqjoysjxft .gt_group_heading {
+#nprysfibdx .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1886,7 +1886,7 @@ Important
   text-align: left;
 }
 
-#dqjoysjxft .gt_empty_group_heading {
+#nprysfibdx .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1901,15 +1901,15 @@ Important
   vertical-align: middle;
 }
 
-#dqjoysjxft .gt_from_md > :first-child {
+#nprysfibdx .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#dqjoysjxft .gt_from_md > :last-child {
+#nprysfibdx .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#dqjoysjxft .gt_row {
+#nprysfibdx .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1928,7 +1928,7 @@ Important
   overflow-x: hidden;
 }
 
-#dqjoysjxft .gt_stub {
+#nprysfibdx .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1941,7 +1941,7 @@ Important
   padding-right: 5px;
 }
 
-#dqjoysjxft .gt_stub_row_group {
+#nprysfibdx .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1955,15 +1955,15 @@ Important
   vertical-align: top;
 }
 
-#dqjoysjxft .gt_row_group_first td {
+#nprysfibdx .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#dqjoysjxft .gt_row_group_first th {
+#nprysfibdx .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#dqjoysjxft .gt_summary_row {
+#nprysfibdx .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1973,16 +1973,16 @@ Important
   padding-right: 5px;
 }
 
-#dqjoysjxft .gt_first_summary_row {
+#nprysfibdx .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#dqjoysjxft .gt_first_summary_row.thick {
+#nprysfibdx .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#dqjoysjxft .gt_last_summary_row {
+#nprysfibdx .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1992,7 +1992,7 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#dqjoysjxft .gt_grand_summary_row {
+#nprysfibdx .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2002,7 +2002,7 @@ Important
   padding-right: 5px;
 }
 
-#dqjoysjxft .gt_first_grand_summary_row {
+#nprysfibdx .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2012,7 +2012,7 @@ Important
   border-top-color: #D3D3D3;
 }
 
-#dqjoysjxft .gt_last_grand_summary_row_top {
+#nprysfibdx .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2022,11 +2022,11 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#dqjoysjxft .gt_striped {
+#nprysfibdx .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#dqjoysjxft .gt_table_body {
+#nprysfibdx .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2035,7 +2035,7 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#dqjoysjxft .gt_footnotes {
+#nprysfibdx .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2049,7 +2049,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#dqjoysjxft .gt_footnote {
+#nprysfibdx .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -2058,7 +2058,7 @@ Important
   padding-right: 5px;
 }
 
-#dqjoysjxft .gt_sourcenotes {
+#nprysfibdx .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2072,7 +2072,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#dqjoysjxft .gt_sourcenote {
+#nprysfibdx .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -2080,72 +2080,72 @@ Important
   padding-right: 5px;
 }
 
-#dqjoysjxft .gt_left {
+#nprysfibdx .gt_left {
   text-align: left;
 }
 
-#dqjoysjxft .gt_center {
+#nprysfibdx .gt_center {
   text-align: center;
 }
 
-#dqjoysjxft .gt_right {
+#nprysfibdx .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#dqjoysjxft .gt_font_normal {
+#nprysfibdx .gt_font_normal {
   font-weight: normal;
 }
 
-#dqjoysjxft .gt_font_bold {
+#nprysfibdx .gt_font_bold {
   font-weight: bold;
 }
 
-#dqjoysjxft .gt_font_italic {
+#nprysfibdx .gt_font_italic {
   font-style: italic;
 }
 
-#dqjoysjxft .gt_super {
+#nprysfibdx .gt_super {
   font-size: 65%;
 }
 
-#dqjoysjxft .gt_footnote_marks {
+#nprysfibdx .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#dqjoysjxft .gt_asterisk {
+#nprysfibdx .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#dqjoysjxft .gt_indent_1 {
+#nprysfibdx .gt_indent_1 {
   text-indent: 5px;
 }
 
-#dqjoysjxft .gt_indent_2 {
+#nprysfibdx .gt_indent_2 {
   text-indent: 10px;
 }
 
-#dqjoysjxft .gt_indent_3 {
+#nprysfibdx .gt_indent_3 {
   text-indent: 15px;
 }
 
-#dqjoysjxft .gt_indent_4 {
+#nprysfibdx .gt_indent_4 {
   text-indent: 20px;
 }
 
-#dqjoysjxft .gt_indent_5 {
+#nprysfibdx .gt_indent_5 {
   text-indent: 25px;
 }
 
-#dqjoysjxft .katex-display {
+#nprysfibdx .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#dqjoysjxft div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#nprysfibdx div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -2255,7 +2255,7 @@ Important
 <span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">pull</span>()</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
-<p>Le nombre total d’adresse de messagerie trouvées (doublons compris) vaut <strong>43482</strong> à comparer avec les <strong>43536</strong> symboles <code>@</code> découverts dans l’ensemble des champs <code>Authors@R</code></p>
+<p>Le nombre total d’adresse de messagerie trouvées (doublons compris) vaut <strong>43506</strong> à comparer avec les <strong>43560</strong> symboles <code>@</code> découverts dans l’ensemble des champs <code>Authors@R</code></p>
 <section id="récupération-des-lignes-où-le-nombre-demails-nest-pas-celui-espéré" class="level3" data-number="9.1">
 <h3 data-number="9.1" class="anchored" data-anchor-id="récupération-des-lignes-où-le-nombre-demails-nest-pas-celui-espéré"><span class="header-section-number">9.1</span> Récupération des lignes où le nombre d’emails n’est pas celui espéré</h3>
 <p>On compare la valeur du champ <code>emails_count</code> à celle du champ <code>emails_count_estimated</code> (Parce que les adresses doublons sont considérées comme adresses valides)</p>
@@ -2273,23 +2273,23 @@ Important
 <span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">gt</span>()</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="ornbdcgxgv" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#ornbdcgxgv table {
+<div id="qapbvbdopb" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#qapbvbdopb table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#ornbdcgxgv thead, #ornbdcgxgv tbody, #ornbdcgxgv tfoot, #ornbdcgxgv tr, #ornbdcgxgv td, #ornbdcgxgv th {
+#qapbvbdopb thead, #qapbvbdopb tbody, #qapbvbdopb tfoot, #qapbvbdopb tr, #qapbvbdopb td, #qapbvbdopb th {
   border-style: none;
 }
 
-#ornbdcgxgv p {
+#qapbvbdopb p {
   margin: 0;
   padding: 0;
 }
 
-#ornbdcgxgv .gt_table {
+#qapbvbdopb .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -2315,12 +2315,12 @@ Important
   border-left-color: #D3D3D3;
 }
 
-#ornbdcgxgv .gt_caption {
+#qapbvbdopb .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#ornbdcgxgv .gt_title {
+#qapbvbdopb .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -2332,7 +2332,7 @@ Important
   border-bottom-width: 0;
 }
 
-#ornbdcgxgv .gt_subtitle {
+#qapbvbdopb .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -2344,7 +2344,7 @@ Important
   border-top-width: 0;
 }
 
-#ornbdcgxgv .gt_heading {
+#qapbvbdopb .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -2356,13 +2356,13 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#ornbdcgxgv .gt_bottom_border {
+#qapbvbdopb .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#ornbdcgxgv .gt_col_headings {
+#qapbvbdopb .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2377,7 +2377,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#ornbdcgxgv .gt_col_heading {
+#qapbvbdopb .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2397,7 +2397,7 @@ Important
   overflow-x: hidden;
 }
 
-#ornbdcgxgv .gt_column_spanner_outer {
+#qapbvbdopb .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2409,15 +2409,15 @@ Important
   padding-right: 4px;
 }
 
-#ornbdcgxgv .gt_column_spanner_outer:first-child {
+#qapbvbdopb .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#ornbdcgxgv .gt_column_spanner_outer:last-child {
+#qapbvbdopb .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#ornbdcgxgv .gt_column_spanner {
+#qapbvbdopb .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -2429,11 +2429,11 @@ Important
   width: 100%;
 }
 
-#ornbdcgxgv .gt_spanner_row {
+#qapbvbdopb .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#ornbdcgxgv .gt_group_heading {
+#qapbvbdopb .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2459,7 +2459,7 @@ Important
   text-align: left;
 }
 
-#ornbdcgxgv .gt_empty_group_heading {
+#qapbvbdopb .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -2474,15 +2474,15 @@ Important
   vertical-align: middle;
 }
 
-#ornbdcgxgv .gt_from_md > :first-child {
+#qapbvbdopb .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#ornbdcgxgv .gt_from_md > :last-child {
+#qapbvbdopb .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#ornbdcgxgv .gt_row {
+#qapbvbdopb .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2501,7 +2501,7 @@ Important
   overflow-x: hidden;
 }
 
-#ornbdcgxgv .gt_stub {
+#qapbvbdopb .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2514,7 +2514,7 @@ Important
   padding-right: 5px;
 }
 
-#ornbdcgxgv .gt_stub_row_group {
+#qapbvbdopb .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2528,15 +2528,15 @@ Important
   vertical-align: top;
 }
 
-#ornbdcgxgv .gt_row_group_first td {
+#qapbvbdopb .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#ornbdcgxgv .gt_row_group_first th {
+#qapbvbdopb .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#ornbdcgxgv .gt_summary_row {
+#qapbvbdopb .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2546,16 +2546,16 @@ Important
   padding-right: 5px;
 }
 
-#ornbdcgxgv .gt_first_summary_row {
+#qapbvbdopb .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#ornbdcgxgv .gt_first_summary_row.thick {
+#qapbvbdopb .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#ornbdcgxgv .gt_last_summary_row {
+#qapbvbdopb .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2565,7 +2565,7 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#ornbdcgxgv .gt_grand_summary_row {
+#qapbvbdopb .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2575,7 +2575,7 @@ Important
   padding-right: 5px;
 }
 
-#ornbdcgxgv .gt_first_grand_summary_row {
+#qapbvbdopb .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2585,7 +2585,7 @@ Important
   border-top-color: #D3D3D3;
 }
 
-#ornbdcgxgv .gt_last_grand_summary_row_top {
+#qapbvbdopb .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2595,11 +2595,11 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#ornbdcgxgv .gt_striped {
+#qapbvbdopb .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#ornbdcgxgv .gt_table_body {
+#qapbvbdopb .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2608,7 +2608,7 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#ornbdcgxgv .gt_footnotes {
+#qapbvbdopb .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2622,7 +2622,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#ornbdcgxgv .gt_footnote {
+#qapbvbdopb .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -2631,7 +2631,7 @@ Important
   padding-right: 5px;
 }
 
-#ornbdcgxgv .gt_sourcenotes {
+#qapbvbdopb .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2645,7 +2645,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#ornbdcgxgv .gt_sourcenote {
+#qapbvbdopb .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -2653,72 +2653,72 @@ Important
   padding-right: 5px;
 }
 
-#ornbdcgxgv .gt_left {
+#qapbvbdopb .gt_left {
   text-align: left;
 }
 
-#ornbdcgxgv .gt_center {
+#qapbvbdopb .gt_center {
   text-align: center;
 }
 
-#ornbdcgxgv .gt_right {
+#qapbvbdopb .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#ornbdcgxgv .gt_font_normal {
+#qapbvbdopb .gt_font_normal {
   font-weight: normal;
 }
 
-#ornbdcgxgv .gt_font_bold {
+#qapbvbdopb .gt_font_bold {
   font-weight: bold;
 }
 
-#ornbdcgxgv .gt_font_italic {
+#qapbvbdopb .gt_font_italic {
   font-style: italic;
 }
 
-#ornbdcgxgv .gt_super {
+#qapbvbdopb .gt_super {
   font-size: 65%;
 }
 
-#ornbdcgxgv .gt_footnote_marks {
+#qapbvbdopb .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#ornbdcgxgv .gt_asterisk {
+#qapbvbdopb .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#ornbdcgxgv .gt_indent_1 {
+#qapbvbdopb .gt_indent_1 {
   text-indent: 5px;
 }
 
-#ornbdcgxgv .gt_indent_2 {
+#qapbvbdopb .gt_indent_2 {
   text-indent: 10px;
 }
 
-#ornbdcgxgv .gt_indent_3 {
+#qapbvbdopb .gt_indent_3 {
   text-indent: 15px;
 }
 
-#ornbdcgxgv .gt_indent_4 {
+#qapbvbdopb .gt_indent_4 {
   text-indent: 20px;
 }
 
-#ornbdcgxgv .gt_indent_5 {
+#qapbvbdopb .gt_indent_5 {
   text-indent: 25px;
 }
 
-#ornbdcgxgv .katex-display {
+#qapbvbdopb .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#ornbdcgxgv div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#qapbvbdopb div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -2945,23 +2945,23 @@ Important
 <span id="cb15-27"><a href="#cb15-27" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="vgedhyaogr" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#vgedhyaogr table {
+<div id="aathhurbon" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#aathhurbon table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#vgedhyaogr thead, #vgedhyaogr tbody, #vgedhyaogr tfoot, #vgedhyaogr tr, #vgedhyaogr td, #vgedhyaogr th {
+#aathhurbon thead, #aathhurbon tbody, #aathhurbon tfoot, #aathhurbon tr, #aathhurbon td, #aathhurbon th {
   border-style: none;
 }
 
-#vgedhyaogr p {
+#aathhurbon p {
   margin: 0;
   padding: 0;
 }
 
-#vgedhyaogr .gt_table {
+#aathhurbon .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -2987,12 +2987,12 @@ Important
   border-left-color: #D3D3D3;
 }
 
-#vgedhyaogr .gt_caption {
+#aathhurbon .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#vgedhyaogr .gt_title {
+#aathhurbon .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -3004,7 +3004,7 @@ Important
   border-bottom-width: 0;
 }
 
-#vgedhyaogr .gt_subtitle {
+#aathhurbon .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -3016,7 +3016,7 @@ Important
   border-top-width: 0;
 }
 
-#vgedhyaogr .gt_heading {
+#aathhurbon .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -3028,13 +3028,13 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#vgedhyaogr .gt_bottom_border {
+#aathhurbon .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#vgedhyaogr .gt_col_headings {
+#aathhurbon .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3049,7 +3049,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#vgedhyaogr .gt_col_heading {
+#aathhurbon .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3069,7 +3069,7 @@ Important
   overflow-x: hidden;
 }
 
-#vgedhyaogr .gt_column_spanner_outer {
+#aathhurbon .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3081,15 +3081,15 @@ Important
   padding-right: 4px;
 }
 
-#vgedhyaogr .gt_column_spanner_outer:first-child {
+#aathhurbon .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#vgedhyaogr .gt_column_spanner_outer:last-child {
+#aathhurbon .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#vgedhyaogr .gt_column_spanner {
+#aathhurbon .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -3101,11 +3101,11 @@ Important
   width: 100%;
 }
 
-#vgedhyaogr .gt_spanner_row {
+#aathhurbon .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#vgedhyaogr .gt_group_heading {
+#aathhurbon .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3131,7 +3131,7 @@ Important
   text-align: left;
 }
 
-#vgedhyaogr .gt_empty_group_heading {
+#aathhurbon .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -3146,15 +3146,15 @@ Important
   vertical-align: middle;
 }
 
-#vgedhyaogr .gt_from_md > :first-child {
+#aathhurbon .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#vgedhyaogr .gt_from_md > :last-child {
+#aathhurbon .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#vgedhyaogr .gt_row {
+#aathhurbon .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3173,7 +3173,7 @@ Important
   overflow-x: hidden;
 }
 
-#vgedhyaogr .gt_stub {
+#aathhurbon .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3186,7 +3186,7 @@ Important
   padding-right: 5px;
 }
 
-#vgedhyaogr .gt_stub_row_group {
+#aathhurbon .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3200,15 +3200,15 @@ Important
   vertical-align: top;
 }
 
-#vgedhyaogr .gt_row_group_first td {
+#aathhurbon .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#vgedhyaogr .gt_row_group_first th {
+#aathhurbon .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#vgedhyaogr .gt_summary_row {
+#aathhurbon .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3218,16 +3218,16 @@ Important
   padding-right: 5px;
 }
 
-#vgedhyaogr .gt_first_summary_row {
+#aathhurbon .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#vgedhyaogr .gt_first_summary_row.thick {
+#aathhurbon .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#vgedhyaogr .gt_last_summary_row {
+#aathhurbon .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3237,7 +3237,7 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#vgedhyaogr .gt_grand_summary_row {
+#aathhurbon .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3247,7 +3247,7 @@ Important
   padding-right: 5px;
 }
 
-#vgedhyaogr .gt_first_grand_summary_row {
+#aathhurbon .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3257,7 +3257,7 @@ Important
   border-top-color: #D3D3D3;
 }
 
-#vgedhyaogr .gt_last_grand_summary_row_top {
+#aathhurbon .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3267,11 +3267,11 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#vgedhyaogr .gt_striped {
+#aathhurbon .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#vgedhyaogr .gt_table_body {
+#aathhurbon .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3280,7 +3280,7 @@ Important
   border-bottom-color: #D3D3D3;
 }
 
-#vgedhyaogr .gt_footnotes {
+#aathhurbon .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3294,7 +3294,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#vgedhyaogr .gt_footnote {
+#aathhurbon .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -3303,7 +3303,7 @@ Important
   padding-right: 5px;
 }
 
-#vgedhyaogr .gt_sourcenotes {
+#aathhurbon .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3317,7 +3317,7 @@ Important
   border-right-color: #D3D3D3;
 }
 
-#vgedhyaogr .gt_sourcenote {
+#aathhurbon .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -3325,72 +3325,72 @@ Important
   padding-right: 5px;
 }
 
-#vgedhyaogr .gt_left {
+#aathhurbon .gt_left {
   text-align: left;
 }
 
-#vgedhyaogr .gt_center {
+#aathhurbon .gt_center {
   text-align: center;
 }
 
-#vgedhyaogr .gt_right {
+#aathhurbon .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#vgedhyaogr .gt_font_normal {
+#aathhurbon .gt_font_normal {
   font-weight: normal;
 }
 
-#vgedhyaogr .gt_font_bold {
+#aathhurbon .gt_font_bold {
   font-weight: bold;
 }
 
-#vgedhyaogr .gt_font_italic {
+#aathhurbon .gt_font_italic {
   font-style: italic;
 }
 
-#vgedhyaogr .gt_super {
+#aathhurbon .gt_super {
   font-size: 65%;
 }
 
-#vgedhyaogr .gt_footnote_marks {
+#aathhurbon .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#vgedhyaogr .gt_asterisk {
+#aathhurbon .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#vgedhyaogr .gt_indent_1 {
+#aathhurbon .gt_indent_1 {
   text-indent: 5px;
 }
 
-#vgedhyaogr .gt_indent_2 {
+#aathhurbon .gt_indent_2 {
   text-indent: 10px;
 }
 
-#vgedhyaogr .gt_indent_3 {
+#aathhurbon .gt_indent_3 {
   text-indent: 15px;
 }
 
-#vgedhyaogr .gt_indent_4 {
+#aathhurbon .gt_indent_4 {
   text-indent: 20px;
 }
 
-#vgedhyaogr .gt_indent_5 {
+#aathhurbon .gt_indent_5 {
   text-indent: 25px;
 }
 
-#vgedhyaogr .katex-display {
+#aathhurbon .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#vgedhyaogr div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#aathhurbon div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -3611,10 +3611,10 @@ Note
 </div>
 <div id="callout-4" class="callout-4-contents callout-collapse collapse show">
 <div class="callout-body-container callout-body">
-<p>Sur les 43401 recensés on dénombre :</p>
+<p>Sur les 43425 recensés on dénombre :</p>
 <ul>
-<li>24267 emails différents,</li>
-<li>4891 serveurs de messagerie différents,</li>
+<li>24278 emails différents,</li>
+<li>4892 serveurs de messagerie différents,</li>
 <li>184 TLD différents,</li>
 </ul>
 </div>
@@ -3630,7 +3630,7 @@ Note
 <span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarize</span>(<span class="at">email_per_pkg =</span> <span class="fu">n</span>(), <span class="at">.by =</span> <span class="st">"Package"</span>) <span class="sc">|&gt;</span>  </span>
 <span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(email_per_pkg)) <span class="sc">|&gt;</span></span>
 <span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="at">n =</span> <span class="dv">20</span>)</span>
-<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; # A tibble: 23,182 × 2</span></span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; # A tibble: 23,196 × 2</span></span>
 <span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;    Package         email_per_pkg</span></span>
 <span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;    &lt;chr&gt;                   &lt;int&gt;</span></span>
 <span id="cb19-8"><a href="#cb19-8" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;  1 mlpack                    152</span></span>
@@ -3653,7 +3653,7 @@ Note
 <span id="cb19-25"><a href="#cb19-25" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; 18 EpiNow2                    20</span></span>
 <span id="cb19-26"><a href="#cb19-26" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; 19 shinyscholar               20</span></span>
 <span id="cb19-27"><a href="#cb19-27" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; 20 tmap                       20</span></span>
-<span id="cb19-28"><a href="#cb19-28" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; # ℹ 23,162 more rows</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb19-28"><a href="#cb19-28" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; # ℹ 23,176 more rows</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
 <section id="classement-par-occurrences-demails" class="level3" data-number="14.2">
@@ -3675,23 +3675,23 @@ Note
 <span id="cb20-14"><a href="#cb20-14" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb20-15"><a href="#cb20-15" aria-hidden="true" tabindex="-1"></a>gt_email_occurrences</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="hizpuyrhal" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#hizpuyrhal table {
+<div id="ucwyzondyw" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#ucwyzondyw table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#hizpuyrhal thead, #hizpuyrhal tbody, #hizpuyrhal tfoot, #hizpuyrhal tr, #hizpuyrhal td, #hizpuyrhal th {
+#ucwyzondyw thead, #ucwyzondyw tbody, #ucwyzondyw tfoot, #ucwyzondyw tr, #ucwyzondyw td, #ucwyzondyw th {
   border-style: none;
 }
 
-#hizpuyrhal p {
+#ucwyzondyw p {
   margin: 0;
   padding: 0;
 }
 
-#hizpuyrhal .gt_table {
+#ucwyzondyw .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -3717,12 +3717,12 @@ Note
   border-left-color: #D3D3D3;
 }
 
-#hizpuyrhal .gt_caption {
+#ucwyzondyw .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#hizpuyrhal .gt_title {
+#ucwyzondyw .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -3734,7 +3734,7 @@ Note
   border-bottom-width: 0;
 }
 
-#hizpuyrhal .gt_subtitle {
+#ucwyzondyw .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -3746,7 +3746,7 @@ Note
   border-top-width: 0;
 }
 
-#hizpuyrhal .gt_heading {
+#ucwyzondyw .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -3758,13 +3758,13 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#hizpuyrhal .gt_bottom_border {
+#ucwyzondyw .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#hizpuyrhal .gt_col_headings {
+#ucwyzondyw .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3779,7 +3779,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#hizpuyrhal .gt_col_heading {
+#ucwyzondyw .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3799,7 +3799,7 @@ Note
   overflow-x: hidden;
 }
 
-#hizpuyrhal .gt_column_spanner_outer {
+#ucwyzondyw .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3811,15 +3811,15 @@ Note
   padding-right: 4px;
 }
 
-#hizpuyrhal .gt_column_spanner_outer:first-child {
+#ucwyzondyw .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#hizpuyrhal .gt_column_spanner_outer:last-child {
+#ucwyzondyw .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#hizpuyrhal .gt_column_spanner {
+#ucwyzondyw .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -3831,11 +3831,11 @@ Note
   width: 100%;
 }
 
-#hizpuyrhal .gt_spanner_row {
+#ucwyzondyw .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#hizpuyrhal .gt_group_heading {
+#ucwyzondyw .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3861,7 +3861,7 @@ Note
   text-align: left;
 }
 
-#hizpuyrhal .gt_empty_group_heading {
+#ucwyzondyw .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -3876,15 +3876,15 @@ Note
   vertical-align: middle;
 }
 
-#hizpuyrhal .gt_from_md > :first-child {
+#ucwyzondyw .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#hizpuyrhal .gt_from_md > :last-child {
+#ucwyzondyw .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#hizpuyrhal .gt_row {
+#ucwyzondyw .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3903,7 +3903,7 @@ Note
   overflow-x: hidden;
 }
 
-#hizpuyrhal .gt_stub {
+#ucwyzondyw .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3916,7 +3916,7 @@ Note
   padding-right: 5px;
 }
 
-#hizpuyrhal .gt_stub_row_group {
+#ucwyzondyw .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3930,15 +3930,15 @@ Note
   vertical-align: top;
 }
 
-#hizpuyrhal .gt_row_group_first td {
+#ucwyzondyw .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#hizpuyrhal .gt_row_group_first th {
+#ucwyzondyw .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#hizpuyrhal .gt_summary_row {
+#ucwyzondyw .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3948,16 +3948,16 @@ Note
   padding-right: 5px;
 }
 
-#hizpuyrhal .gt_first_summary_row {
+#ucwyzondyw .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#hizpuyrhal .gt_first_summary_row.thick {
+#ucwyzondyw .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#hizpuyrhal .gt_last_summary_row {
+#ucwyzondyw .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3967,7 +3967,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#hizpuyrhal .gt_grand_summary_row {
+#ucwyzondyw .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3977,7 +3977,7 @@ Note
   padding-right: 5px;
 }
 
-#hizpuyrhal .gt_first_grand_summary_row {
+#ucwyzondyw .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3987,7 +3987,7 @@ Note
   border-top-color: #D3D3D3;
 }
 
-#hizpuyrhal .gt_last_grand_summary_row_top {
+#ucwyzondyw .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3997,11 +3997,11 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#hizpuyrhal .gt_striped {
+#ucwyzondyw .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#hizpuyrhal .gt_table_body {
+#ucwyzondyw .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -4010,7 +4010,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#hizpuyrhal .gt_footnotes {
+#ucwyzondyw .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -4024,7 +4024,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#hizpuyrhal .gt_footnote {
+#ucwyzondyw .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -4033,7 +4033,7 @@ Note
   padding-right: 5px;
 }
 
-#hizpuyrhal .gt_sourcenotes {
+#ucwyzondyw .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -4047,7 +4047,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#hizpuyrhal .gt_sourcenote {
+#ucwyzondyw .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -4055,72 +4055,72 @@ Note
   padding-right: 5px;
 }
 
-#hizpuyrhal .gt_left {
+#ucwyzondyw .gt_left {
   text-align: left;
 }
 
-#hizpuyrhal .gt_center {
+#ucwyzondyw .gt_center {
   text-align: center;
 }
 
-#hizpuyrhal .gt_right {
+#ucwyzondyw .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#hizpuyrhal .gt_font_normal {
+#ucwyzondyw .gt_font_normal {
   font-weight: normal;
 }
 
-#hizpuyrhal .gt_font_bold {
+#ucwyzondyw .gt_font_bold {
   font-weight: bold;
 }
 
-#hizpuyrhal .gt_font_italic {
+#ucwyzondyw .gt_font_italic {
   font-style: italic;
 }
 
-#hizpuyrhal .gt_super {
+#ucwyzondyw .gt_super {
   font-size: 65%;
 }
 
-#hizpuyrhal .gt_footnote_marks {
+#ucwyzondyw .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#hizpuyrhal .gt_asterisk {
+#ucwyzondyw .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#hizpuyrhal .gt_indent_1 {
+#ucwyzondyw .gt_indent_1 {
   text-indent: 5px;
 }
 
-#hizpuyrhal .gt_indent_2 {
+#ucwyzondyw .gt_indent_2 {
   text-indent: 10px;
 }
 
-#hizpuyrhal .gt_indent_3 {
+#ucwyzondyw .gt_indent_3 {
   text-indent: 15px;
 }
 
-#hizpuyrhal .gt_indent_4 {
+#ucwyzondyw .gt_indent_4 {
   text-indent: 20px;
 }
 
-#hizpuyrhal .gt_indent_5 {
+#ucwyzondyw .gt_indent_5 {
   text-indent: 25px;
 }
 
-#hizpuyrhal .katex-display {
+#ucwyzondyw .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#hizpuyrhal div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#ucwyzondyw div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -4305,7 +4305,7 @@ Note
 </tr>
 </tbody><tfoot>
 <tr class="gt_footnotes odd">
-<td colspan="2" class="gt_footnote"><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span> Données valables pour le 2026-12-29</td>
+<td colspan="2" class="gt_footnote"><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span> Données valables pour le 2026-12-30</td>
 </tr>
 </tfoot>
 
@@ -4348,7 +4348,7 @@ Note
 <span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a>eq<span class="sc">$</span>coefficients</span>
 <span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; (Intercept)      log(n) </span></span>
-<span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;    9.504445   -2.371227</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;    9.506175   -2.371565</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="true" aria-label="Toggle callout">
@@ -4364,7 +4364,7 @@ Note
 <div class="callout-body-container callout-body">
 <p>Soit <code>n</code> le nombre d’occurrences d’un email</p>
 <p>Soit <code>freq</code> le nombre d’emails apparaissant avec cette occurrence <code>n</code></p>
-<p>On a <span class="math display">\[\ln(freq) = a \times \ln(n) + b\]</span> Soit <span class="math display">\[e^{\ln(freq)} = e^{a \times \ln(n)} \times e^b\]</span> Soit <span class="math display">\[freq = e^{\ln(n^a)} \times e^b\]</span> Soit <span class="math display">\[freq = n^a \times e^b\]</span> avec <span class="math inline">\(a =\)</span> -2.371227 et <span class="math inline">\(b =\)</span> 9.5044453</p>
+<p>On a <span class="math display">\[\ln(freq) = a \times \ln(n) + b\]</span> Soit <span class="math display">\[e^{\ln(freq)} = e^{a \times \ln(n)} \times e^b\]</span> Soit <span class="math display">\[freq = e^{\ln(n^a)} \times e^b\]</span> Soit <span class="math display">\[freq = n^a \times e^b\]</span> avec <span class="math inline">\(a =\)</span> -2.3715649 et <span class="math inline">\(b =\)</span> 9.5061746</p>
 </div>
 </div>
 </div>
@@ -4394,23 +4394,23 @@ Note
 <span id="cb23-17"><a href="#cb23-17" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb23-18"><a href="#cb23-18" aria-hidden="true" tabindex="-1"></a>gt_mail_server_occurrences</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="cqlvnyredk" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#cqlvnyredk table {
+<div id="ziaknoixpj" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#ziaknoixpj table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#cqlvnyredk thead, #cqlvnyredk tbody, #cqlvnyredk tfoot, #cqlvnyredk tr, #cqlvnyredk td, #cqlvnyredk th {
+#ziaknoixpj thead, #ziaknoixpj tbody, #ziaknoixpj tfoot, #ziaknoixpj tr, #ziaknoixpj td, #ziaknoixpj th {
   border-style: none;
 }
 
-#cqlvnyredk p {
+#ziaknoixpj p {
   margin: 0;
   padding: 0;
 }
 
-#cqlvnyredk .gt_table {
+#ziaknoixpj .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -4436,12 +4436,12 @@ Note
   border-left-color: #D3D3D3;
 }
 
-#cqlvnyredk .gt_caption {
+#ziaknoixpj .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#cqlvnyredk .gt_title {
+#ziaknoixpj .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -4453,7 +4453,7 @@ Note
   border-bottom-width: 0;
 }
 
-#cqlvnyredk .gt_subtitle {
+#ziaknoixpj .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -4465,7 +4465,7 @@ Note
   border-top-width: 0;
 }
 
-#cqlvnyredk .gt_heading {
+#ziaknoixpj .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -4477,13 +4477,13 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#cqlvnyredk .gt_bottom_border {
+#ziaknoixpj .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#cqlvnyredk .gt_col_headings {
+#ziaknoixpj .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -4498,7 +4498,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#cqlvnyredk .gt_col_heading {
+#ziaknoixpj .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4518,7 +4518,7 @@ Note
   overflow-x: hidden;
 }
 
-#cqlvnyredk .gt_column_spanner_outer {
+#ziaknoixpj .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4530,15 +4530,15 @@ Note
   padding-right: 4px;
 }
 
-#cqlvnyredk .gt_column_spanner_outer:first-child {
+#ziaknoixpj .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#cqlvnyredk .gt_column_spanner_outer:last-child {
+#ziaknoixpj .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#cqlvnyredk .gt_column_spanner {
+#ziaknoixpj .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -4550,11 +4550,11 @@ Note
   width: 100%;
 }
 
-#cqlvnyredk .gt_spanner_row {
+#ziaknoixpj .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#cqlvnyredk .gt_group_heading {
+#ziaknoixpj .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4580,7 +4580,7 @@ Note
   text-align: left;
 }
 
-#cqlvnyredk .gt_empty_group_heading {
+#ziaknoixpj .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -4595,15 +4595,15 @@ Note
   vertical-align: middle;
 }
 
-#cqlvnyredk .gt_from_md > :first-child {
+#ziaknoixpj .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#cqlvnyredk .gt_from_md > :last-child {
+#ziaknoixpj .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#cqlvnyredk .gt_row {
+#ziaknoixpj .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4622,7 +4622,7 @@ Note
   overflow-x: hidden;
 }
 
-#cqlvnyredk .gt_stub {
+#ziaknoixpj .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4635,7 +4635,7 @@ Note
   padding-right: 5px;
 }
 
-#cqlvnyredk .gt_stub_row_group {
+#ziaknoixpj .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4649,15 +4649,15 @@ Note
   vertical-align: top;
 }
 
-#cqlvnyredk .gt_row_group_first td {
+#ziaknoixpj .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#cqlvnyredk .gt_row_group_first th {
+#ziaknoixpj .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#cqlvnyredk .gt_summary_row {
+#ziaknoixpj .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -4667,16 +4667,16 @@ Note
   padding-right: 5px;
 }
 
-#cqlvnyredk .gt_first_summary_row {
+#ziaknoixpj .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#cqlvnyredk .gt_first_summary_row.thick {
+#ziaknoixpj .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#cqlvnyredk .gt_last_summary_row {
+#ziaknoixpj .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4686,7 +4686,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#cqlvnyredk .gt_grand_summary_row {
+#ziaknoixpj .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -4696,7 +4696,7 @@ Note
   padding-right: 5px;
 }
 
-#cqlvnyredk .gt_first_grand_summary_row {
+#ziaknoixpj .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4706,7 +4706,7 @@ Note
   border-top-color: #D3D3D3;
 }
 
-#cqlvnyredk .gt_last_grand_summary_row_top {
+#ziaknoixpj .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4716,11 +4716,11 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#cqlvnyredk .gt_striped {
+#ziaknoixpj .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#cqlvnyredk .gt_table_body {
+#ziaknoixpj .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -4729,7 +4729,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#cqlvnyredk .gt_footnotes {
+#ziaknoixpj .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -4743,7 +4743,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#cqlvnyredk .gt_footnote {
+#ziaknoixpj .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -4752,7 +4752,7 @@ Note
   padding-right: 5px;
 }
 
-#cqlvnyredk .gt_sourcenotes {
+#ziaknoixpj .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -4766,7 +4766,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#cqlvnyredk .gt_sourcenote {
+#ziaknoixpj .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -4774,72 +4774,72 @@ Note
   padding-right: 5px;
 }
 
-#cqlvnyredk .gt_left {
+#ziaknoixpj .gt_left {
   text-align: left;
 }
 
-#cqlvnyredk .gt_center {
+#ziaknoixpj .gt_center {
   text-align: center;
 }
 
-#cqlvnyredk .gt_right {
+#ziaknoixpj .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#cqlvnyredk .gt_font_normal {
+#ziaknoixpj .gt_font_normal {
   font-weight: normal;
 }
 
-#cqlvnyredk .gt_font_bold {
+#ziaknoixpj .gt_font_bold {
   font-weight: bold;
 }
 
-#cqlvnyredk .gt_font_italic {
+#ziaknoixpj .gt_font_italic {
   font-style: italic;
 }
 
-#cqlvnyredk .gt_super {
+#ziaknoixpj .gt_super {
   font-size: 65%;
 }
 
-#cqlvnyredk .gt_footnote_marks {
+#ziaknoixpj .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#cqlvnyredk .gt_asterisk {
+#ziaknoixpj .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#cqlvnyredk .gt_indent_1 {
+#ziaknoixpj .gt_indent_1 {
   text-indent: 5px;
 }
 
-#cqlvnyredk .gt_indent_2 {
+#ziaknoixpj .gt_indent_2 {
   text-indent: 10px;
 }
 
-#cqlvnyredk .gt_indent_3 {
+#ziaknoixpj .gt_indent_3 {
   text-indent: 15px;
 }
 
-#cqlvnyredk .gt_indent_4 {
+#ziaknoixpj .gt_indent_4 {
   text-indent: 20px;
 }
 
-#cqlvnyredk .gt_indent_5 {
+#ziaknoixpj .gt_indent_5 {
   text-indent: 25px;
 }
 
-#cqlvnyredk .katex-display {
+#ziaknoixpj .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#cqlvnyredk div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#ziaknoixpj div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -4860,7 +4860,7 @@ Note
 <tbody class="gt_table_body">
 <tr class="odd">
 <td class="gt_row gt_left" headers="email_domain">gmail.com</td>
-<td class="gt_row gt_right" headers="n">7139</td>
+<td class="gt_row gt_right" headers="n">7144</td>
 </tr>
 <tr class="even">
 <td class="gt_row gt_left" headers="email_domain">hotmail.com</td>
@@ -4868,7 +4868,7 @@ Note
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="email_domain">outlook.com</td>
-<td class="gt_row gt_right" headers="n">211</td>
+<td class="gt_row gt_right" headers="n">212</td>
 </tr>
 <tr class="even">
 <td class="gt_row gt_left" headers="email_domain">umich.edu</td>
@@ -4888,7 +4888,7 @@ Note
 </tr>
 <tr class="even">
 <td class="gt_row gt_left" headers="email_domain">uw.edu</td>
-<td class="gt_row gt_right" headers="n">99</td>
+<td class="gt_row gt_right" headers="n">98</td>
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="email_domain">protonmail.com</td>
@@ -4948,7 +4948,7 @@ Note
 </tr>
 </tbody><tfoot>
 <tr class="gt_footnotes odd">
-<td colspan="2" class="gt_footnote"><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span> Données valables pour le 2026-12-29</td>
+<td colspan="2" class="gt_footnote"><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span> Données valables pour le 2026-12-30</td>
 </tr>
 </tfoot>
 
@@ -4979,23 +4979,23 @@ Note
 <span id="cb24-16"><a href="#cb24-16" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb24-17"><a href="#cb24-17" aria-hidden="true" tabindex="-1"></a>gt_TLD_occurrences</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="cvqmxltvku" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#cvqmxltvku table {
+<div id="syxojwvqzu" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#syxojwvqzu table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#cvqmxltvku thead, #cvqmxltvku tbody, #cvqmxltvku tfoot, #cvqmxltvku tr, #cvqmxltvku td, #cvqmxltvku th {
+#syxojwvqzu thead, #syxojwvqzu tbody, #syxojwvqzu tfoot, #syxojwvqzu tr, #syxojwvqzu td, #syxojwvqzu th {
   border-style: none;
 }
 
-#cvqmxltvku p {
+#syxojwvqzu p {
   margin: 0;
   padding: 0;
 }
 
-#cvqmxltvku .gt_table {
+#syxojwvqzu .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -5021,12 +5021,12 @@ Note
   border-left-color: #D3D3D3;
 }
 
-#cvqmxltvku .gt_caption {
+#syxojwvqzu .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#cvqmxltvku .gt_title {
+#syxojwvqzu .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -5038,7 +5038,7 @@ Note
   border-bottom-width: 0;
 }
 
-#cvqmxltvku .gt_subtitle {
+#syxojwvqzu .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -5050,7 +5050,7 @@ Note
   border-top-width: 0;
 }
 
-#cvqmxltvku .gt_heading {
+#syxojwvqzu .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -5062,13 +5062,13 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#cvqmxltvku .gt_bottom_border {
+#syxojwvqzu .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#cvqmxltvku .gt_col_headings {
+#syxojwvqzu .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -5083,7 +5083,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#cvqmxltvku .gt_col_heading {
+#syxojwvqzu .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -5103,7 +5103,7 @@ Note
   overflow-x: hidden;
 }
 
-#cvqmxltvku .gt_column_spanner_outer {
+#syxojwvqzu .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -5115,15 +5115,15 @@ Note
   padding-right: 4px;
 }
 
-#cvqmxltvku .gt_column_spanner_outer:first-child {
+#syxojwvqzu .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#cvqmxltvku .gt_column_spanner_outer:last-child {
+#syxojwvqzu .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#cvqmxltvku .gt_column_spanner {
+#syxojwvqzu .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -5135,11 +5135,11 @@ Note
   width: 100%;
 }
 
-#cvqmxltvku .gt_spanner_row {
+#syxojwvqzu .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#cvqmxltvku .gt_group_heading {
+#syxojwvqzu .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5165,7 +5165,7 @@ Note
   text-align: left;
 }
 
-#cvqmxltvku .gt_empty_group_heading {
+#syxojwvqzu .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -5180,15 +5180,15 @@ Note
   vertical-align: middle;
 }
 
-#cvqmxltvku .gt_from_md > :first-child {
+#syxojwvqzu .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#cvqmxltvku .gt_from_md > :last-child {
+#syxojwvqzu .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#cvqmxltvku .gt_row {
+#syxojwvqzu .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5207,7 +5207,7 @@ Note
   overflow-x: hidden;
 }
 
-#cvqmxltvku .gt_stub {
+#syxojwvqzu .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -5220,7 +5220,7 @@ Note
   padding-right: 5px;
 }
 
-#cvqmxltvku .gt_stub_row_group {
+#syxojwvqzu .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -5234,15 +5234,15 @@ Note
   vertical-align: top;
 }
 
-#cvqmxltvku .gt_row_group_first td {
+#syxojwvqzu .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#cvqmxltvku .gt_row_group_first th {
+#syxojwvqzu .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#cvqmxltvku .gt_summary_row {
+#syxojwvqzu .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -5252,16 +5252,16 @@ Note
   padding-right: 5px;
 }
 
-#cvqmxltvku .gt_first_summary_row {
+#syxojwvqzu .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#cvqmxltvku .gt_first_summary_row.thick {
+#syxojwvqzu .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#cvqmxltvku .gt_last_summary_row {
+#syxojwvqzu .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5271,7 +5271,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#cvqmxltvku .gt_grand_summary_row {
+#syxojwvqzu .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -5281,7 +5281,7 @@ Note
   padding-right: 5px;
 }
 
-#cvqmxltvku .gt_first_grand_summary_row {
+#syxojwvqzu .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5291,7 +5291,7 @@ Note
   border-top-color: #D3D3D3;
 }
 
-#cvqmxltvku .gt_last_grand_summary_row_top {
+#syxojwvqzu .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5301,11 +5301,11 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#cvqmxltvku .gt_striped {
+#syxojwvqzu .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#cvqmxltvku .gt_table_body {
+#syxojwvqzu .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -5314,7 +5314,7 @@ Note
   border-bottom-color: #D3D3D3;
 }
 
-#cvqmxltvku .gt_footnotes {
+#syxojwvqzu .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -5328,7 +5328,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#cvqmxltvku .gt_footnote {
+#syxojwvqzu .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -5337,7 +5337,7 @@ Note
   padding-right: 5px;
 }
 
-#cvqmxltvku .gt_sourcenotes {
+#syxojwvqzu .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -5351,7 +5351,7 @@ Note
   border-right-color: #D3D3D3;
 }
 
-#cvqmxltvku .gt_sourcenote {
+#syxojwvqzu .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -5359,72 +5359,72 @@ Note
   padding-right: 5px;
 }
 
-#cvqmxltvku .gt_left {
+#syxojwvqzu .gt_left {
   text-align: left;
 }
 
-#cvqmxltvku .gt_center {
+#syxojwvqzu .gt_center {
   text-align: center;
 }
 
-#cvqmxltvku .gt_right {
+#syxojwvqzu .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#cvqmxltvku .gt_font_normal {
+#syxojwvqzu .gt_font_normal {
   font-weight: normal;
 }
 
-#cvqmxltvku .gt_font_bold {
+#syxojwvqzu .gt_font_bold {
   font-weight: bold;
 }
 
-#cvqmxltvku .gt_font_italic {
+#syxojwvqzu .gt_font_italic {
   font-style: italic;
 }
 
-#cvqmxltvku .gt_super {
+#syxojwvqzu .gt_super {
   font-size: 65%;
 }
 
-#cvqmxltvku .gt_footnote_marks {
+#syxojwvqzu .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#cvqmxltvku .gt_asterisk {
+#syxojwvqzu .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#cvqmxltvku .gt_indent_1 {
+#syxojwvqzu .gt_indent_1 {
   text-indent: 5px;
 }
 
-#cvqmxltvku .gt_indent_2 {
+#syxojwvqzu .gt_indent_2 {
   text-indent: 10px;
 }
 
-#cvqmxltvku .gt_indent_3 {
+#syxojwvqzu .gt_indent_3 {
   text-indent: 15px;
 }
 
-#cvqmxltvku .gt_indent_4 {
+#syxojwvqzu .gt_indent_4 {
   text-indent: 20px;
 }
 
-#cvqmxltvku .gt_indent_5 {
+#syxojwvqzu .gt_indent_5 {
   text-indent: 25px;
 }
 
-#cvqmxltvku .katex-display {
+#syxojwvqzu .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#cvqmxltvku div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#syxojwvqzu div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -5445,7 +5445,7 @@ Note
 <tbody class="gt_table_body">
 <tr class="odd">
 <td class="gt_row gt_left" headers="tld">com</td>
-<td class="gt_row gt_right" headers="n">9629</td>
+<td class="gt_row gt_right" headers="n">9634</td>
 </tr>
 <tr class="even">
 <td class="gt_row gt_left" headers="tld">edu</td>
@@ -5457,11 +5457,11 @@ Note
 </tr>
 <tr class="even">
 <td class="gt_row gt_left" headers="tld">uk</td>
-<td class="gt_row gt_right" headers="n">908</td>
+<td class="gt_row gt_right" headers="n">909</td>
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="tld">fr</td>
-<td class="gt_row gt_right" headers="n">780</td>
+<td class="gt_row gt_right" headers="n">781</td>
 </tr>
 <tr class="even">
 <td class="gt_row gt_left" headers="tld">org</td>
@@ -5493,11 +5493,11 @@ Note
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="tld">br</td>
-<td class="gt_row gt_right" headers="n">345</td>
+<td class="gt_row gt_right" headers="n">344</td>
 </tr>
 <tr class="even">
 <td class="gt_row gt_left" headers="tld">cn</td>
-<td class="gt_row gt_right" headers="n">307</td>
+<td class="gt_row gt_right" headers="n">308</td>
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="tld">gov</td>
@@ -5541,7 +5541,7 @@ Note
 </tr>
 </tbody><tfoot>
 <tr class="gt_footnotes odd">
-<td colspan="2" class="gt_footnote"><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span> Données valables pour le 2026-12-29</td>
+<td colspan="2" class="gt_footnote"><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span> Données valables pour le 2026-12-30</td>
 </tr>
 </tfoot>
 
@@ -5618,7 +5618,7 @@ Note
 <span id="cb27-13"><a href="#cb27-13" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb27-14"><a href="#cb27-14" aria-hidden="true" tabindex="-1"></a>tld_id <span class="ot">&lt;-</span> <span class="st">"fr"</span></span>
 <span id="cb27-15"><a href="#cb27-15" aria-hidden="true" tabindex="-1"></a><span class="fu">find_pkgs_by_tld</span>(tld_id) <span class="sc">|&gt;</span> <span class="fu">length</span>()</span>
-<span id="cb27-16"><a href="#cb27-16" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] 893</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb27-16"><a href="#cb27-16" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] 894</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 
 
